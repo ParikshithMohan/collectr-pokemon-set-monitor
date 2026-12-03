@@ -27,6 +27,14 @@ HEADERS = {
 }
 
 BASELINE_PATH = Path(__file__).with_name("baseline.json")
+CHANGES_LOG_PATH = Path(__file__).with_name("changes_log.json")
+
+
+def set_collectr_url(language: str, group_id: str, web_slug: str) -> str:
+    """Return the direct Collectr URL for a set when slug is present."""
+    if web_slug:
+        return f"https://app.getcollectr.com/sets/category/3/{web_slug}?groupId={group_id}&cardType=cards"
+    return URLS[language]
 
 
 def fetch_html(url: str, timeout: int = 25, retries: int = 3) -> str:
@@ -102,6 +110,78 @@ def save_baseline(path: Path, data: dict[str, dict[str, dict]]) -> None:
     )
 
 
+def load_changes_log(path: Path) -> list[dict]:
+    """Load saved additions log JSON, or return empty list if missing."""
+    if not path.exists():
+        return []
+    data = json.loads(path.read_text(encoding="utf-8"))
+    return data if isinstance(data, list) else []
+
+
+def append_changes_log(path: Path, diff: dict, detected_at: str) -> int:
+    """Append newly added sets and card-count additions to changes_log.json."""
+    entries = load_changes_log(path)
+    seen_keys = {e.get("event_key") for e in entries if e.get("event_key")}
+    added = 0
+
+    for s in diff["new_sets"]:
+        event_key = f"{s['language']}:{s['id']}:new_set:{s['card_count']}"
+        if event_key in seen_keys:
+            continue
+        entries.append(
+            {
+                "event_key": event_key,
+                "detected_at": detected_at,
+                "source": "github_actions",
+                "language": s["language"],
+                "change_type": "new_set",
+                "catalog_group_id": s["id"],
+                "set_name": s["name"],
+                "old_count": None,
+                "new_count": int(s["card_count"]),
+                "delta": int(s["card_count"]),
+                "release_date": s.get("release_date", ""),
+                "web_slug": s.get("web_slug", ""),
+                "collectr_url": set_collectr_url(s["language"], s["id"], s.get("web_slug", "")),
+            }
+        )
+        seen_keys.add(event_key)
+        added += 1
+
+    for c in diff["count_changes"]:
+        if int(c["delta"]) <= 0:
+            continue
+        event_key = f"{c['language']}:{c['id']}:count:{c['old_count']}->{c['new_count']}"
+        if event_key in seen_keys:
+            continue
+        entries.append(
+            {
+                "event_key": event_key,
+                "detected_at": detected_at,
+                "source": "github_actions",
+                "language": c["language"],
+                "change_type": "cards_added",
+                "catalog_group_id": c["id"],
+                "set_name": c["name"],
+                "old_count": int(c["old_count"]),
+                "new_count": int(c["new_count"]),
+                "delta": int(c["delta"]),
+                "release_date": c.get("release_date", ""),
+                "web_slug": c.get("web_slug", ""),
+                "collectr_url": set_collectr_url(c["language"], c["id"], c.get("web_slug", "")),
+            }
+        )
+        seen_keys.add(event_key)
+        added += 1
+
+    if added > 0 or not path.exists():
+        path.write_text(
+            json.dumps(entries, ensure_ascii=False, indent=2) + "\n",
+            encoding="utf-8",
+        )
+    return added
+
+
 def compute_diff(
     baseline: dict[str, dict[str, dict]],
     live: dict[str, dict[str, dict]],
@@ -130,6 +210,8 @@ def compute_diff(
                             "old_count": old_count,
                             "new_count": new_count,
                             "delta": new_count - old_count,
+                            "release_date": item.get("release_date", ""),
+                            "web_slug": item.get("web_slug", ""),
                         }
                     )
 
@@ -272,8 +354,10 @@ def main() -> int:
         else URLS["english"]
     )
     send_ntfy(topic, title, body, click_url, server=server)
+    detected_at = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    logged = append_changes_log(CHANGES_LOG_PATH, diff, detected_at)
     save_baseline(BASELINE_PATH, live)
-    print("Notification sent and baseline updated.")
+    print(f"Notification sent, logged {logged} addition(s), and baseline updated.")
     return 0
 
 
