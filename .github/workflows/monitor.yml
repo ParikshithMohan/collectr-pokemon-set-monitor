@@ -14,9 +14,14 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: collectr-monitor
+  cancel-in-progress: false
+
 jobs:
   check-collectr:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -32,6 +37,10 @@ jobs:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
         run: python monitor.py --test-notify
 
+      # Writes every new set and card addition to changes_log.json with the
+      # Collectr set URL, each card's product URL, and Scrydex / Rare Candy
+      # search URLs, then updates baseline.json. Runs before the notification
+      # so a push failure can never lose a detection.
       - name: Check Collectr English and Japanese sets
         env:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
@@ -44,5 +53,20 @@ jobs:
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git add baseline.json changes_log.json
             git commit -m "Update Collectr set baseline and additions log"
+            git pull --rebase --autostash
             git push
           fi
+
+      - name: Show pending holding
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          p = Path("changes_log.json")
+          rows = json.loads(p.read_text(encoding="utf-8")) if p.exists() else []
+          print(f"logged events: {len(rows)}")
+          for r in rows[-10:]:
+              print(f"  {r.get('detected_at')} {r.get('language')} {r.get('set_name')} "
+                    f"{r.get('change_type')} {r.get('old_count')}->{r.get('new_count')}")
+              print(f"    set: {r.get('set_url') or r.get('collectr_url')}")
+          PY

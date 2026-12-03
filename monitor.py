@@ -44,6 +44,15 @@ def card_collectr_url(product_id: str) -> str:
     return f"https://app.getcollectr.com/explore/product/{product_id}"
 
 
+def search_urls(name: str) -> dict[str, str]:
+    """Provider search URLs, so a set or card can be found there in one click."""
+    term = urllib.parse.quote((name or "").strip())
+    return {
+        "scrydex_search_url": f"https://scrydex.com/search?q={term}",
+        "rarecandy_search_url": f"https://rarecandy.com/search?q={term}",
+    }
+
+
 def infer_set_code(card_number: str) -> str:
     """Extract embedded promo/set suffix from card numbers like '024/BW-P' when present."""
     num = (card_number or "").strip()
@@ -99,9 +108,10 @@ def normalize_card(item: dict, language: str, set_info: dict, change_type: str) 
     group_id = str(item.get("catalog_group_id") or set_info.get("id") or "").strip()
     web_slug = str(item.get("web_slug_group") or set_info.get("web_slug") or "").strip()
     set_name = str(item.get("catalog_group") or set_info.get("name") or "").strip()
+    product_name = str(item.get("product_name") or "").strip()
     return {
         "product_id": product_id,
-        "product_name": str(item.get("product_name") or "").strip(),
+        "product_name": product_name,
         "card_number": card_number,
         "set_code": infer_set_code(card_number),
         "set_name": set_name,
@@ -115,6 +125,8 @@ def normalize_card(item: dict, language: str, set_info: dict, change_type: str) 
         "latest_price": str(item.get("latest_price") or "").strip(),
         "image_url": str(item.get("image_url") or "").strip(),
         "card_url": card_collectr_url(product_id),
+        "set_url": set_collectr_url(language, group_id, web_slug),
+        **search_urls(product_name),
         "raw": item,
     }
 
@@ -163,6 +175,9 @@ def extract_sets_from_html(html: str, language: str) -> dict[str, dict]:
                 "card_count": card_count,
                 "release_date": str(item.get("release_date") or "").strip(),
                 "web_slug": str(item.get("web_slug_group") or "").strip(),
+                "collectr_url": set_collectr_url(
+                    language, group_id, str(item.get("web_slug_group") or "").strip()
+                ),
             }
         if sets_by_id:
             return sets_by_id
@@ -239,6 +254,9 @@ def append_changes_log(
                 "release_date": s.get("release_date", ""),
                 "web_slug": s.get("web_slug", ""),
                 "collectr_url": set_collectr_url(s["language"], s["id"], s.get("web_slug", "")),
+                "set_url": set_collectr_url(s["language"], s["id"], s.get("web_slug", "")),
+                **search_urls(s["name"]),
+                "cards_captured": len(raw_cards),
                 "needs_full_pagination": needed > 30 or (needed > 0 and len(raw_cards) < min(needed, 30)),
                 "cards": [normalize_card(card, s["language"], s, "new_set") for card in raw_cards],
             }
@@ -276,6 +294,9 @@ def append_changes_log(
                 "release_date": c.get("release_date", ""),
                 "web_slug": c.get("web_slug", ""),
                 "collectr_url": set_collectr_url(c["language"], c["id"], c.get("web_slug", "")),
+                "set_url": set_collectr_url(c["language"], c["id"], c.get("web_slug", "")),
+                **search_urls(c["name"]),
+                "cards_captured": len(raw_cards),
                 "needs_full_pagination": delta > 30 or len(raw_cards) < min(delta, 30),
                 "cards": [normalize_card(card, c["language"], c, "cards_added") for card in raw_cards],
             }
@@ -450,9 +471,10 @@ def main() -> int:
     if args.dry_run:
         return 0
 
-    if not topic:
-        print("NTFY_TOPIC is missing; skipping notification and leaving baseline unchanged.", file=sys.stderr)
-        return 1
+    # Log and baseline first: a notification failure must never lose a detection.
+    detected_at = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    logged = append_changes_log(CHANGES_LOG_PATH, diff, detected_at)
+    save_baseline(BASELINE_PATH, live)
 
     click_url = (
         URLS["japanese"]
@@ -462,11 +484,18 @@ def main() -> int:
         )
         else URLS["english"]
     )
-    send_ntfy(topic, title, body, click_url, server=server)
-    detected_at = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
-    logged = append_changes_log(CHANGES_LOG_PATH, diff, detected_at)
-    save_baseline(BASELINE_PATH, live)
-    print(f"Notification sent, logged {logged} addition(s), and baseline updated.")
+    notify_error = ""
+    if not topic:
+        notify_error = "NTFY_TOPIC is missing"
+    else:
+        try:
+            send_ntfy(topic, title, body, click_url, server=server)
+        except Exception as exc:  # noqa: BLE001
+            notify_error = str(exc)
+
+    print(f"Logged {logged} addition(s) and updated baseline.")
+    if notify_error:
+        print(f"WARNING: notification not sent: {notify_error}", file=sys.stderr)
     return 0
 
 
