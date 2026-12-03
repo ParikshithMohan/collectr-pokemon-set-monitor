@@ -11,6 +11,7 @@ import re
 import sys
 import time
 import urllib.error
+import urllib.parse
 import urllib.request
 
 URLS = {
@@ -33,8 +34,89 @@ CHANGES_LOG_PATH = Path(__file__).with_name("changes_log.json")
 def set_collectr_url(language: str, group_id: str, web_slug: str) -> str:
     """Return the direct Collectr URL for a set when slug is present."""
     if web_slug:
-        return f"https://app.getcollectr.com/sets/category/3/{web_slug}?groupId={group_id}&cardType=cards"
+        slug_q = urllib.parse.quote(web_slug, safe="")
+        return f"https://app.getcollectr.com/sets/category/3/{slug_q}?groupId={group_id}&cardType=cards"
     return URLS[language]
+
+
+def card_collectr_url(product_id: str) -> str:
+    """Return the direct Collectr URL for an individual card."""
+    return f"https://app.getcollectr.com/explore/product/{product_id}"
+
+
+def infer_set_code(card_number: str) -> str:
+    """Extract embedded promo/set suffix from card numbers like '024/BW-P' when present."""
+    num = (card_number or "").strip()
+    if "/" not in num:
+        return ""
+    suffix = num.split("/", 1)[1].strip()
+    if suffix and not suffix.isdigit() and any(ch.isalpha() for ch in suffix):
+        return suffix
+    return ""
+
+
+def extract_cards_from_set_ssr(
+    web_slug: str,
+    group_id: str,
+    language: str,
+    limit: int = 30,
+) -> list[dict]:
+    """Fetch up to 30 newest cards from a Collectr set page SSR payload."""
+    base_url = set_collectr_url(language, group_id, web_slug)
+    sep = "&" if "?" in base_url else "?"
+    html = fetch_html(f"{base_url}{sep}sortType=dateAdded&sortOrder=desc")
+    pushes = re.findall(r'self\.__next_f\.push\(\[1,"(.*?)"\]\)', html, re.S)
+    decoder = json.JSONDecoder()
+    for chunk in pushes:
+        if '"product_id"' not in chunk and '\\"product_id\\"' not in chunk:
+            continue
+        decoded = json.loads('"' + chunk + '"')
+        marker = '"pages":[{"data":['
+        idx = decoded.find(marker)
+        if idx == -1:
+            continue
+        arr_start = decoded.find("[", idx + len('"pages":[{"data":'))
+        raw_cards, _ = decoder.raw_decode(decoded, arr_start)
+        if isinstance(raw_cards, list):
+            return raw_cards[:limit]
+    return []
+
+
+def normalize_card(item: dict, language: str, set_info: dict, change_type: str) -> dict:
+    """Normalize a Collectr catalog card object into a granular record."""
+    product_id = str(item.get("product_id", "")).strip()
+    raw_num = str(item.get("card_number") or "").strip()
+    card_number = "" if raw_num.lower() == "none" else raw_num
+    primary_variant = str(item.get("product_sub_type") or "").strip()
+    variants: list[str] = []
+    if primary_variant:
+        variants.append(primary_variant)
+    for grp in item.get("unique_sub_type_groups") or []:
+        vt = str((grp or {}).get("product_sub_type") or "").strip()
+        if vt and vt not in variants:
+            variants.append(vt)
+
+    group_id = str(item.get("catalog_group_id") or set_info.get("id") or "").strip()
+    web_slug = str(item.get("web_slug_group") or set_info.get("web_slug") or "").strip()
+    set_name = str(item.get("catalog_group") or set_info.get("name") or "").strip()
+    return {
+        "product_id": product_id,
+        "product_name": str(item.get("product_name") or "").strip(),
+        "card_number": card_number,
+        "set_code": infer_set_code(card_number),
+        "set_name": set_name,
+        "catalog_group_id": group_id,
+        "web_slug": web_slug,
+        "language": language,
+        "change_type": change_type,
+        "rarity": str(item.get("rarity") or "").strip(),
+        "primary_variant": primary_variant,
+        "variants": variants,
+        "latest_price": str(item.get("latest_price") or "").strip(),
+        "image_url": str(item.get("image_url") or "").strip(),
+        "card_url": card_collectr_url(product_id),
+        "raw": item,
+    }
 
 
 def fetch_html(url: str, timeout: int = 25, retries: int = 3) -> str:
@@ -118,8 +200,13 @@ def load_changes_log(path: Path) -> list[dict]:
     return data if isinstance(data, list) else []
 
 
-def append_changes_log(path: Path, diff: dict, detected_at: str) -> int:
-    """Append newly added sets and card-count additions to changes_log.json."""
+def append_changes_log(
+    path: Path,
+    diff: dict,
+    detected_at: str,
+    fetch_cards: bool = True,
+) -> int:
+    """Append newly added sets and card-count additions (with card details) to changes_log.json."""
     entries = load_changes_log(path)
     seen_keys = {e.get("event_key") for e in entries if e.get("event_key")}
     added = 0
@@ -128,6 +215,15 @@ def append_changes_log(path: Path, diff: dict, detected_at: str) -> int:
         event_key = f"{s['language']}:{s['id']}:new_set:{s['card_count']}"
         if event_key in seen_keys:
             continue
+        needed = int(s["card_count"])
+        raw_cards = []
+        if fetch_cards and s.get("web_slug") and needed > 0:
+            try:
+                raw_cards = extract_cards_from_set_ssr(
+                    s["web_slug"], s["id"], s["language"], limit=min(needed, 30)
+                )
+            except Exception:
+                raw_cards = []
         entries.append(
             {
                 "event_key": event_key,
@@ -138,22 +234,33 @@ def append_changes_log(path: Path, diff: dict, detected_at: str) -> int:
                 "catalog_group_id": s["id"],
                 "set_name": s["name"],
                 "old_count": None,
-                "new_count": int(s["card_count"]),
-                "delta": int(s["card_count"]),
+                "new_count": needed,
+                "delta": needed,
                 "release_date": s.get("release_date", ""),
                 "web_slug": s.get("web_slug", ""),
                 "collectr_url": set_collectr_url(s["language"], s["id"], s.get("web_slug", "")),
+                "needs_full_pagination": needed > 30 or (needed > 0 and len(raw_cards) < min(needed, 30)),
+                "cards": [normalize_card(card, s["language"], s, "new_set") for card in raw_cards],
             }
         )
         seen_keys.add(event_key)
         added += 1
 
     for c in diff["count_changes"]:
-        if int(c["delta"]) <= 0:
+        delta = int(c["delta"])
+        if delta <= 0:
             continue
         event_key = f"{c['language']}:{c['id']}:count:{c['old_count']}->{c['new_count']}"
         if event_key in seen_keys:
             continue
+        raw_cards = []
+        if fetch_cards and c.get("web_slug"):
+            try:
+                raw_cards = extract_cards_from_set_ssr(
+                    c["web_slug"], c["id"], c["language"], limit=min(delta, 30)
+                )
+            except Exception:
+                raw_cards = []
         entries.append(
             {
                 "event_key": event_key,
@@ -165,10 +272,12 @@ def append_changes_log(path: Path, diff: dict, detected_at: str) -> int:
                 "set_name": c["name"],
                 "old_count": int(c["old_count"]),
                 "new_count": int(c["new_count"]),
-                "delta": int(c["delta"]),
+                "delta": delta,
                 "release_date": c.get("release_date", ""),
                 "web_slug": c.get("web_slug", ""),
                 "collectr_url": set_collectr_url(c["language"], c["id"], c.get("web_slug", "")),
+                "needs_full_pagination": delta > 30 or len(raw_cards) < min(delta, 30),
+                "cards": [normalize_card(card, c["language"], c, "cards_added") for card in raw_cards],
             }
         )
         seen_keys.add(event_key)
