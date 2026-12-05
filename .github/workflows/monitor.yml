@@ -2,7 +2,7 @@ name: Monitor Collectr Pokemon Sets
 
 on:
   schedule:
-    - cron: '0 */6 * * *'
+    - cron: '7 */6 * * *'
   workflow_dispatch:
     inputs:
       test_notify:
