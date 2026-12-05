@@ -196,7 +196,7 @@ def load_baseline(path: Path) -> dict[str, dict[str, dict]]:
     """Load saved baseline JSON, or return empty structure if missing."""
     if not path.exists():
         return {"english": {}, "japanese": {}}
-    return json.loads(path.read_text(encoding="utf-8"))
+    return json.loads(path.read_text(encoding="utf-8-sig"))
 
 
 def save_baseline(path: Path, data: dict[str, dict[str, dict]]) -> None:
@@ -211,7 +211,7 @@ def load_changes_log(path: Path) -> list[dict]:
     """Load saved additions log JSON, or return empty list if missing."""
     if not path.exists():
         return []
-    data = json.loads(path.read_text(encoding="utf-8"))
+    data = json.loads(path.read_text(encoding="utf-8-sig"))
     return data if isinstance(data, list) else []
 
 
@@ -423,11 +423,20 @@ def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--seed", action="store_true", help="Write baseline.json without notifying.")
     parser.add_argument("--test-notify", action="store_true", help="Send a test ntfy notification.")
+    parser.add_argument("--alert", default="", help="Send one ntfy alert with this text and exit; used when a run fails.")
     parser.add_argument("--dry-run", action="store_true", help="Check diff without writing or notifying.")
     args = parser.parse_args()
 
     topic = os.environ.get("NTFY_TOPIC", "").strip()
     server = os.environ.get("NTFY_SERVER", "https://ntfy.sh").strip() or "https://ntfy.sh"
+
+    if args.alert:
+        if not topic:
+            print("NTFY_TOPIC is required for --alert", file=sys.stderr)
+            return 1
+        send_ntfy(topic, "Collectr Monitor FAILED", args.alert, URLS["english"], server=server)
+        print("Failure alert sent.")
+        return 0
 
     if args.test_notify:
         if not topic:
@@ -495,7 +504,10 @@ def main() -> int:
 
     print(f"Logged {logged} addition(s) and updated baseline.")
     if notify_error:
+        # The detection is safe on disk, but an alert that never left is a
+        # broken pipeline: fail the run so the workflow's failure step reports it.
         print(f"WARNING: notification not sent: {notify_error}", file=sys.stderr)
+        return 1
     return 0
 
 

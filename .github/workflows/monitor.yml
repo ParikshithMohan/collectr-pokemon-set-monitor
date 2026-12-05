@@ -70,3 +70,11 @@ jobs:
                     f"{r.get('change_type')} {r.get('old_count')}->{r.get('new_count')}")
               print(f"    set: {r.get('set_url') or r.get('collectr_url')}")
           PY
+
+      # A broken scrape or a dead ntfy topic must never look like "no changes".
+      - name: Alert on failure
+        if: failure()
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: |
+          python monitor.py --alert "Collectr monitor run failed. Detection may be down - check the Actions run log." || true
