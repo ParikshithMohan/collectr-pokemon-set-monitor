@@ -1,1 +1,169 @@
-[]
+[
+  {
+    "event_key": "japanese:1000257:count:41->42",
+    "detected_at": "2026-12-10T22:28:12Z",
+    "source": "github_actions",
+    "language": "japanese",
+    "change_type": "cards_added",
+    "catalog_group_id": "1000257",
+    "set_name": "Unnumbered Promos (1999)",
+    "old_count": 41,
+    "new_count": 42,
+    "delta": 1,
+    "release_date": "1999-01-01T00:00:00.000Z",
+    "web_slug": "unnumbered-promos-1999",
+    "collectr_url": "https://app.getcollectr.com/sets/category/3/unnumbered-promos-1999?groupId=1000257&cardType=cards",
+    "set_url": "https://app.getcollectr.com/sets/category/3/unnumbered-promos-1999?groupId=1000257&cardType=cards",
+    "scrydex_search_url": "https://scrydex.com/search?q=Unnumbered%20Promos%20%281999%29",
+    "rarecandy_search_url": "https://rarecandy.com/search?q=Unnumbered%20Promos%20%281999%29",
+    "cards_captured": 1,
+    "needs_full_pagination": false,
+    "cards": [
+      {
+        "product_id": "674624",
+        "product_name": "Ancient Mew (Nintedo Error Print)",
+        "card_number": "",
+        "set_code": "",
+        "set_name": "Unnumbered Promos (1999)",
+        "catalog_group_id": "1000257",
+        "web_slug": "unnumbered-promos-1999",
+        "language": "japanese",
+        "change_type": "cards_added",
+        "rarity": "Promo",
+        "primary_variant": "Holofoil",
+        "variants": [
+          "Holofoil"
+        ],
+        "latest_price": "200.0000",
+        "image_url": "https://public.getcollectr.com/public-assets/products/product_674624.png?optimizer=image&format=webp&width=1200&quality=80&strip=metadata",
+        "card_url": "https://app.getcollectr.com/explore/product/674624",
+        "set_url": "https://app.getcollectr.com/sets/category/3/unnumbered-promos-1999?groupId=1000257&cardType=cards",
+        "scrydex_search_url": "https://scrydex.com/search?q=Ancient%20Mew%20%28Nintedo%20Error%20Print%29",
+        "rarecandy_search_url": "https://rarecandy.com/search?q=Ancient%20Mew%20%28Nintedo%20Error%20Print%29",
+        "raw": {
+          "product_id": "674624",
+          "catalog_category": "3",
+          "catalog_category_name": "Pokemon",
+          "catalog_group": "Unnumbered Promos (1999)",
+          "catalog_group_id": "1000257",
+          "product_name": "Ancient Mew (Nintedo Error Print) ",
+          "image_url": "https://public.getcollectr.com/public-assets/products/product_674624.png?optimizer=image&format=webp&width=1200&quality=80&strip=metadata",
+          "card_number": "",
+          "rarity": "Promo",
+          "product_sub_type": "Holofoil",
+          "is_card": true,
+          "unique_sub_type_groups": [
+            {
+              "grade_id": "1",
+              "product_sub_type": "Holofoil"
+            },
+            {
+              "grade_id": "11",
+              "product_sub_type": "Holofoil"
+            },
+            {
+              "grade_id": "12",
+              "product_sub_type": "Holofoil"
+            },
+            {
+              "grade_id": "129",
+              "product_sub_type": "Holofoil"
+            },
+            {
+              "grade_id": "24",
+              "product_sub_type": "Holofoil"
+            },
+            {
+              "grade_id": "28",
+              "product_sub_type": "Holofoil"
+            },
+            {
+              "grade_id": "29",
+              "product_sub_type": "Holofoil"
+            },
+            {
+              "grade_id": "3",
+              "product_sub_type": "Holofoil"
+            },
+            {
+              "grade_id": "30",
+              "product_sub_type": "Holofoil"
+            },
+            {
+              "grade_id": "39",
+              "product_sub_type": "Holofoil"
+            },
+            {
+              "grade_id": "4",
+              "product_sub_type": "Holofoil"
+            },
+            {
+              "grade_id": "43",
+              "product_sub_type": "Holofoil"
+            },
+            {
+              "grade_id": "47",
+              "product_sub_type": "Holofoil"
+            },
+            {
+              "grade_id": "48",
+              "product_sub_type": "Holofoil"
+            },
+            {
+              "grade_id": "49",
+              "product_sub_type": "Holofoil"
+            },
+            {
+              "grade_id": "5",
+              "product_sub_type": "Holofoil"
+            },
+            {
+              "grade_id": "51",
+              "product_sub_type": "Holofoil"
+            },
+            {
+              "grade_id": "52",
+              "product_sub_type": "Holofoil"
+            },
+            {
+              "grade_id": "53",
+              "product_sub_type": "Holofoil"
+            },
+            {
+              "grade_id": "6",
+              "product_sub_type": "Holofoil"
+            },
+            {
+              "grade_id": "7",
+              "product_sub_type": "Holofoil"
+            },
+            {
+              "grade_id": "74",
+              "product_sub_type": "Holofoil"
+            },
+            {
+              "grade_id": "76",
+              "product_sub_type": "Holofoil"
+            },
+            {
+              "grade_id": "8",
+              "product_sub_type": "Holofoil"
+            },
+            {
+              "grade_id": "9",
+              "product_sub_type": "Holofoil"
+            }
+          ],
+          "latest_price": "200.0000",
+          "older_market_price": "200.0000",
+          "market_price_diff": "0",
+          "market_price_percentage_diff": "0",
+          "watchlist": false,
+          "is_owned": false,
+          "web_slug_group": "unnumbered-promos-1999",
+          "web_slug_category": "3"
+        }
+      }
+    ]
+  }
+]
