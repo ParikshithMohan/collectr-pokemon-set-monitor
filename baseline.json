@@ -2,1074 +2,1253 @@
   "english": {
     "1367": {
       "card_count": 120,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/rising-rivals?groupId=1367&cardType=cards",
       "name": "Rising Rivals",
       "release_date": "2009-05-16T00:00:00.000Z",
       "web_slug": "rising-rivals"
     },
     "1368": {
       "card_count": 124,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/mysterious-treasures?groupId=1368&cardType=cards",
       "name": "Mysterious Treasures",
       "release_date": "2007-08-01T00:00:00.000Z",
       "web_slug": "mysterious-treasures"
     },
     "1369": {
       "card_count": 106,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/stormfront?groupId=1369&cardType=cards",
       "name": "Stormfront",
       "release_date": "2008-11-05T00:00:00.000Z",
       "web_slug": "stormfront"
     },
     "1370": {
       "card_count": 105,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/plasma-blast?groupId=1370&cardType=cards",
       "name": "Plasma Blast",
       "release_date": "2013-08-14T00:00:00.000Z",
       "web_slug": "plasma-blast"
     },
     "1372": {
       "card_count": 182,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/skyridge?groupId=1372&cardType=cards",
       "name": "Skyridge",
       "release_date": "2003-05-12T00:00:00.000Z",
       "web_slug": "skyridge"
     },
     "1373": {
       "card_count": 83,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/team-rocket?groupId=1373&cardType=cards",
       "name": "Team Rocket",
       "release_date": "2000-04-24T00:00:00.000Z",
       "web_slug": "team-rocket"
     },
     "1374": {
       "card_count": 110,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/legendary-collection?groupId=1374&cardType=cards",
       "name": "Legendary Collection",
       "release_date": "2002-05-24T00:00:00.000Z",
       "web_slug": "legendary-collection"
     },
     "1375": {
       "card_count": 165,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/expedition?groupId=1375&cardType=cards",
       "name": "Expedition",
       "release_date": "2002-09-15T00:00:00.000Z",
       "web_slug": "expedition"
     },
     "1376": {
       "card_count": 100,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/ex-dragon?groupId=1376&cardType=cards",
       "name": "EX Dragon",
       "release_date": "2003-09-18T00:00:00.000Z",
       "web_slug": "ex-dragon"
     },
     "1377": {
       "card_count": 97,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/ex-team-magma-vs-team-aqua?groupId=1377&cardType=cards",
       "name": "EX Team Magma vs Team Aqua",
       "release_date": "2004-03-15T00:00:00.000Z",
       "web_slug": "ex-team-magma-vs-team-aqua"
     },
     "1378": {
       "card_count": 93,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/ex-legend-maker?groupId=1378&cardType=cards",
       "name": "EX Legend Maker",
       "release_date": "2006-02-13T00:00:00.000Z",
       "web_slug": "ex-legend-maker"
     },
     "1379": {
       "card_count": 111,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/ex-holon-phantoms?groupId=1379&cardType=cards",
       "name": "EX Holon Phantoms",
       "release_date": "2006-05-03T00:00:00.000Z",
       "web_slug": "ex-holon-phantoms"
     },
     "1380": {
       "card_count": 132,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/secret-wonders?groupId=1380&cardType=cards",
       "name": "Secret Wonders",
       "release_date": "2007-11-07T00:00:00.000Z",
       "web_slug": "secret-wonders"
     },
     "1381": {
       "card_count": 103,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/triumphant?groupId=1381&cardType=cards",
       "name": "Triumphant",
       "release_date": "2010-11-03T00:00:00.000Z",
       "web_slug": "triumphant"
     },
     "1382": {
       "card_count": 122,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/plasma-freeze?groupId=1382&cardType=cards",
       "name": "Plasma Freeze",
       "release_date": "2013-05-08T00:00:00.000Z",
       "web_slug": "plasma-freeze"
     },
     "1383": {
       "card_count": 108,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/ex-power-keepers?groupId=1383&cardType=cards",
       "name": "EX Power Keepers",
       "release_date": "2007-02-14T00:00:00.000Z",
       "web_slug": "ex-power-keepers"
     },
     "1384": {
       "card_count": 153,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/supreme-victors?groupId=1384&cardType=cards",
       "name": "Supreme Victors",
       "release_date": "2009-08-19T00:00:00.000Z",
       "web_slug": "supreme-victors"
     },
     "1385": {
       "card_count": 102,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/noble-victories?groupId=1385&cardType=cards",
       "name": "Noble Victories",
       "release_date": "2011-11-16T00:00:00.000Z",
       "web_slug": "noble-victories"
     },
     "1386": {
       "card_count": 111,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/dark-explorers?groupId=1386&cardType=cards",
       "name": "Dark Explorers",
       "release_date": "2012-02-08T00:00:00.000Z",
       "web_slug": "dark-explorers"
     },
     "1387": {
       "card_count": 147,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/xy-base-set?groupId=1387&cardType=cards",
       "name": "XY Base Set",
       "release_date": "2014-02-05T00:00:00.000Z",
       "web_slug": "xy-base-set"
     },
     "1389": {
       "card_count": 66,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/neo-revelation?groupId=1389&cardType=cards",
       "name": "Neo Revelation",
       "release_date": "2001-09-21T00:00:00.000Z",
       "web_slug": "neo-revelation"
     },
     "1390": {
       "card_count": 100,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/majestic-dawn?groupId=1390&cardType=cards",
       "name": "Majestic Dawn",
       "release_date": "2008-05-21T00:00:00.000Z",
       "web_slug": "majestic-dawn"
     },
     "1391": {
       "card_count": 111,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/platinum-arceus?groupId=1391&cardType=cards",
       "name": "Platinum Arceus",
       "release_date": "2009-11-04T00:00:00.000Z",
       "web_slug": "platinum-arceus"
     },
     "1392": {
       "card_count": 100,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/ex-sandstorm?groupId=1392&cardType=cards",
       "name": "EX Sandstorm",
       "release_date": "2003-09-18T00:00:00.000Z",
       "web_slug": "ex-sandstorm"
     },
     "1393": {
       "card_count": 109,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/ex-ruby-and-sapphire?groupId=1393&cardType=cards",
       "name": "EX Ruby & Sapphire",
       "release_date": "2003-07-01T00:00:00.000Z",
       "web_slug": "ex-ruby-and-sapphire"
     },
     "1394": {
       "card_count": 128,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/dragons-exalted?groupId=1394&cardType=cards",
       "name": "Dragons Exalted",
       "release_date": "2012-08-15T00:00:00.000Z",
       "web_slug": "dragons-exalted"
     },
     "1395": {
       "card_count": 100,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/ex-crystal-guardians?groupId=1395&cardType=cards",
       "name": "EX Crystal Guardians",
       "release_date": "2006-08-30T00:00:00.000Z",
       "web_slug": "ex-crystal-guardians"
     },
     "1396": {
       "card_count": 111,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/neo-genesis?groupId=1396&cardType=cards",
       "name": "Neo Genesis",
       "release_date": "2000-12-16T00:00:00.000Z",
       "web_slug": "neo-genesis"
     },
     "1397": {
       "card_count": 186,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/aquapolis?groupId=1397&cardType=cards",
       "name": "Aquapolis",
       "release_date": "2003-01-15T00:00:00.000Z",
       "web_slug": "aquapolis"
     },
     "1398": {
       "card_count": 145,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/ex-unseen-forces?groupId=1398&cardType=cards",
       "name": "EX Unseen Forces",
       "release_date": "2005-08-22T00:00:00.000Z",
       "web_slug": "ex-unseen-forces"
     },
     "1399": {
       "card_count": 96,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/unleashed?groupId=1399&cardType=cards",
       "name": "Unleashed",
       "release_date": "2010-05-12T00:00:00.000Z",
       "web_slug": "unleashed"
     },
     "1400": {
       "card_count": 115,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/black-and-white?groupId=1400&cardType=cards",
       "name": "Black and White",
       "release_date": "2011-04-25T00:00:00.000Z",
       "web_slug": "black-and-white"
     },
     "1401": {
       "card_count": 12,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/mcdonald%27s-promos-2011?groupId=1401&cardType=cards",
       "name": "McDonald's Promos 2011",
       "release_date": "2011-06-17T00:00:00.000Z",
       "web_slug": "mcdonald's-promos-2011"
     },
     "1402": {
       "card_count": 124,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/heartgold-soulsilver?groupId=1402&cardType=cards",
       "name": "HeartGold SoulSilver",
       "release_date": "2010-02-10T00:00:00.000Z",
       "web_slug": "heartgold-soulsilver"
     },
     "1403": {
       "card_count": 91,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/undaunted?groupId=1403&cardType=cards",
       "name": "Undaunted",
       "release_date": "2010-08-18T00:00:00.000Z",
       "web_slug": "undaunted"
     },
     "1404": {
       "card_count": 108,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/ex-deoxys?groupId=1404&cardType=cards",
       "name": "EX Deoxys",
       "release_date": "2005-02-14T00:00:00.000Z",
       "web_slug": "ex-deoxys"
     },
     "1405": {
       "card_count": 106,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/great-encounters?groupId=1405&cardType=cards",
       "name": "Great Encounters",
       "release_date": "2008-02-13T00:00:00.000Z",
       "web_slug": "great-encounters"
     },
     "1406": {
       "card_count": 133,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/platinum?groupId=1406&cardType=cards",
       "name": "Platinum",
       "release_date": "2009-02-11T00:00:00.000Z",
       "web_slug": "platinum"
     },
     "1407": {
       "card_count": 151,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/black-and-white-promos?groupId=1407&cardType=cards",
       "name": "Black and White Promos",
       "release_date": "2011-04-25T00:00:00.000Z",
       "web_slug": "black-and-white-promos"
     },
     "1408": {
       "card_count": 153,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/boundaries-crossed?groupId=1408&cardType=cards",
       "name": "Boundaries Crossed",
       "release_date": "2012-11-07T00:00:00.000Z",
       "web_slug": "boundaries-crossed"
     },
     "1409": {
       "card_count": 115,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/legendary-treasures?groupId=1409&cardType=cards",
       "name": "Legendary Treasures",
       "release_date": "2013-11-06T00:00:00.000Z",
       "web_slug": "legendary-treasures"
     },
     "1410": {
       "card_count": 107,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/ex-emerald?groupId=1410&cardType=cards",
       "name": "EX Emerald",
       "release_date": "2005-05-09T00:00:00.000Z",
       "web_slug": "ex-emerald"
     },
     "1411": {
       "card_count": 102,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/ex-dragon-frontiers?groupId=1411&cardType=cards",
       "name": "EX Dragon Frontiers",
       "release_date": "2006-11-08T00:00:00.000Z",
       "web_slug": "ex-dragon-frontiers"
     },
     "1412": {
       "card_count": 103,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/next-destinies?groupId=1412&cardType=cards",
       "name": "Next Destinies",
       "release_date": "2012-02-08T00:00:00.000Z",
       "web_slug": "next-destinies"
     },
     "1413": {
       "card_count": 138,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/plasma-storm?groupId=1413&cardType=cards",
       "name": "Plasma Storm",
       "release_date": "2013-02-06T00:00:00.000Z",
       "web_slug": "plasma-storm"
     },
     "1414": {
       "card_count": 17,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/pop-series-7?groupId=1414&cardType=cards",
       "name": "POP Series 7",
       "release_date": "2008-03-01T00:00:00.000Z",
       "web_slug": "pop-series-7"
     },
     "1415": {
       "card_count": 106,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/call-of-legends?groupId=1415&cardType=cards",
       "name": "Call of Legends",
       "release_date": "2011-02-09T00:00:00.000Z",
       "web_slug": "call-of-legends"
     },
     "1416": {
       "card_count": 102,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/ex-hidden-legends?groupId=1416&cardType=cards",
       "name": "EX Hidden Legends",
       "release_date": "2004-06-24T00:00:00.000Z",
       "web_slug": "ex-hidden-legends"
     },
     "1417": {
       "card_count": 147,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/legends-awakened?groupId=1417&cardType=cards",
       "name": "Legends Awakened",
       "release_date": "2008-08-20T00:00:00.000Z",
       "web_slug": "legends-awakened"
     },
     "1418": {
       "card_count": 69,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/wotc-promo?groupId=1418&cardType=cards",
       "name": "WoTC Promo",
       "release_date": "1999-07-01T00:00:00.000Z",
       "web_slug": "wotc-promo"
     },
     "1419": {
       "card_count": 116,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/ex-firered-and-leafgreen?groupId=1419&cardType=cards",
       "name": "EX FireRed & LeafGreen",
       "release_date": "2004-09-09T00:00:00.000Z",
       "web_slug": "ex-firered-and-leafgreen"
     },
     "1421": {
       "card_count": 77,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/diamond-and-pearl-promos?groupId=1421&cardType=cards",
       "name": "Diamond and Pearl Promos",
       "release_date": "2007-05-01T00:00:00.000Z",
       "web_slug": "diamond-and-pearl-promos"
     },
     "1422": {
       "card_count": 19,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/pop-series-1?groupId=1422&cardType=cards",
       "name": "POP Series 1",
       "release_date": "2004-09-01T00:00:00.000Z",
       "web_slug": "pop-series-1"
     },
     "1424": {
       "card_count": 98,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/emerging-powers?groupId=1424&cardType=cards",
       "name": "Emerging Powers",
       "release_date": "2011-08-31T00:00:00.000Z",
       "web_slug": "emerging-powers"
     },
     "1426": {
       "card_count": 21,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/dragon-vault?groupId=1426&cardType=cards",
       "name": "Dragon Vault",
       "release_date": "2012-10-05T00:00:00.000Z",
       "web_slug": "dragon-vault"
     },
     "1427": {
       "card_count": 12,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/mcdonald%27s-promos-2012?groupId=1427&cardType=cards",
       "name": "McDonald's Promos 2012",
       "release_date": "2012-06-15T00:00:00.000Z",
       "web_slug": "mcdonald's-promos-2012"
     },
     "1428": {
       "card_count": 111,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/ex-team-rocket-returns?groupId=1428&cardType=cards",
       "name": "EX Team Rocket Returns",
       "release_date": "2004-11-17T00:00:00.000Z",
       "web_slug": "ex-team-rocket-returns"
     },
     "1429": {
       "card_count": 114,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/ex-delta-species?groupId=1429&cardType=cards",
       "name": "EX Delta Species",
       "release_date": "2005-10-31T00:00:00.000Z",
       "web_slug": "ex-delta-species"
     },
     "1430": {
       "card_count": 130,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/diamond-and-pearl?groupId=1430&cardType=cards",
       "name": "Diamond and Pearl",
       "release_date": "2007-05-01T00:00:00.000Z",
       "web_slug": "diamond-and-pearl"
     },
     "1432": {
       "card_count": 18,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/pop-series-6?groupId=1432&cardType=cards",
       "name": "POP Series 6",
       "release_date": "2007-09-01T00:00:00.000Z",
       "web_slug": "pop-series-6"
     },
     "1433": {
       "card_count": 16,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/rumble?groupId=1433&cardType=cards",
       "name": "Rumble",
       "release_date": "2009-12-01T00:00:00.000Z",
       "web_slug": "rumble"
     },
     "1434": {
       "card_count": 75,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/neo-discovery?groupId=1434&cardType=cards",
       "name": "Neo Discovery",
       "release_date": "2001-06-01T00:00:00.000Z",
       "web_slug": "neo-discovery"
     },
     "1439": {
       "card_count": 17,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/pop-series-5?groupId=1439&cardType=cards",
       "name": "POP Series 5",
       "release_date": "2006-09-01T00:00:00.000Z",
       "web_slug": "pop-series-5"
     },
     "1440": {
       "card_count": 132,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/gym-challenge?groupId=1440&cardType=cards",
       "name": "Gym Challenge",
       "release_date": "2000-10-16T00:00:00.000Z",
       "web_slug": "gym-challenge"
     },
     "1441": {
       "card_count": 132,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/gym-heroes?groupId=1441&cardType=cards",
       "name": "Gym Heroes",
       "release_date": "2000-08-14T00:00:00.000Z",
       "web_slug": "gym-heroes"
     },
     "1442": {
       "card_count": 18,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/pop-series-3?groupId=1442&cardType=cards",
       "name": "POP Series 3",
       "release_date": "2006-04-01T00:00:00.000Z",
       "web_slug": "pop-series-3"
     },
     "1444": {
       "card_count": 113,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/neo-destiny?groupId=1444&cardType=cards",
       "name": "Neo Destiny",
       "release_date": "2002-02-28T00:00:00.000Z",
       "web_slug": "neo-destiny"
     },
     "1446": {
       "card_count": 18,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/pop-series-9?groupId=1446&cardType=cards",
       "name": "POP Series 9",
       "release_date": "2009-03-01T00:00:00.000Z",
       "web_slug": "pop-series-9"
     },
     "1447": {
       "card_count": 18,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/pop-series-2?groupId=1447&cardType=cards",
       "name": "POP Series 2",
       "release_date": "2005-08-01T00:00:00.000Z",
       "web_slug": "pop-series-2"
     },
     "1450": {
       "card_count": 18,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/pop-series-8?groupId=1450&cardType=cards",
       "name": "POP Series 8",
       "release_date": "2008-09-01T00:00:00.000Z",
       "web_slug": "pop-series-8"
     },
     "1451": {
       "card_count": 261,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/xy-promos?groupId=1451&cardType=cards",
       "name": "XY Promos",
       "release_date": "2014-02-05T00:00:00.000Z",
       "web_slug": "xy-promos"
     },
     "1452": {
       "card_count": 17,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/pop-series-4?groupId=1452&cardType=cards",
       "name": "POP Series 4",
       "release_date": "2006-08-01T00:00:00.000Z",
       "web_slug": "pop-series-4"
     },
     "1453": {
       "card_count": 38,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/hgss-promos?groupId=1453&cardType=cards",
       "name": "HGSS Promos",
       "release_date": "2010-02-01T00:00:00.000Z",
       "web_slug": "hgss-promos"
     },
     "1464": {
       "card_count": 109,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/flashfire?groupId=1464&cardType=cards",
       "name": "Flashfire",
       "release_date": "2014-05-07T00:00:00.000Z",
       "web_slug": "flashfire"
     },
     "1465": {
       "card_count": 25,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/legendary-treasures-radiant-collections?groupId=1465&cardType=cards",
       "name": "Legendary Treasures: Radiant Collections",
       "release_date": "2013-11-06T00:00:00.000Z",
       "web_slug": "legendary-treasures-radiant-collections"
     },
     "1481": {
       "card_count": 113,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/furious-fists?groupId=1481&cardType=cards",
       "name": "Furious Fists",
       "release_date": "2014-08-13T00:00:00.000Z",
       "web_slug": "furious-fists"
     },
     "1494": {
       "card_count": 122,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/phantom-forces?groupId=1494&cardType=cards",
       "name": "Phantom Forces",
       "release_date": "2014-11-05T00:00:00.000Z",
       "web_slug": "phantom-forces"
     },
     "1509": {
       "card_count": 164,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/primal-clash?groupId=1509&cardType=cards",
       "name": "Primal Clash",
       "release_date": "2015-02-04T00:00:00.000Z",
       "web_slug": "primal-clash"
     },
     "1522": {
       "card_count": 45,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/kalos-starter-set?groupId=1522&cardType=cards",
       "name": "Kalos Starter Set",
       "release_date": "2014-11-05T00:00:00.000Z",
       "web_slug": "kalos-starter-set"
     },
     "1525": {
       "card_count": 34,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/double-crisis?groupId=1525&cardType=cards",
       "name": "Double Crisis",
       "release_date": "2015-03-25T00:00:00.000Z",
       "web_slug": "double-crisis"
     },
     "1534": {
       "card_count": 110,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/roaring-skies?groupId=1534&cardType=cards",
       "name": "Roaring Skies",
       "release_date": "2015-05-06T00:00:00.000Z",
       "web_slug": "roaring-skies"
     },
     "1576": {
       "card_count": 100,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/ancient-origins?groupId=1576&cardType=cards",
       "name": "Ancient Origins",
       "release_date": "2015-08-12T00:00:00.000Z",
       "web_slug": "ancient-origins"
     },
     "1661": {
       "card_count": 164,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/breakthrough?groupId=1661&cardType=cards",
       "name": "BREAKthrough",
       "release_date": "2015-11-04T00:00:00.000Z",
       "web_slug": "breakthrough"
     },
     "1663": {
       "card_count": 102,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/base-set-1st-edition-and-shadowless?groupId=1663&cardType=cards",
       "name": "Base Set (1st Edition & Shadowless)",
       "release_date": "1999-01-09T00:00:00.000Z",
       "web_slug": "base-set-1st-edition-and-shadowless"
     },
     "1692": {
       "card_count": 12,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/mcdonald%27s-promos-2014?groupId=1692&cardType=cards",
       "name": "McDonald's Promos 2014",
       "release_date": "2014-05-23T00:00:00.000Z",
       "web_slug": "mcdonald's-promos-2014"
     },
     "1694": {
       "card_count": 12,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/mcdonald%27s-promos-2015?groupId=1694&cardType=cards",
       "name": "McDonald's Promos 2015",
       "release_date": "2015-05-29T00:00:00.000Z",
       "web_slug": "mcdonald's-promos-2015"
     },
     "1701": {
       "card_count": 123,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/breakpoint?groupId=1701&cardType=cards",
       "name": "BREAKpoint",
       "release_date": "2016-02-03T00:00:00.000Z",
       "web_slug": "breakpoint"
     },
     "1728": {
       "card_count": 83,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/generations?groupId=1728&cardType=cards",
       "name": "Generations",
       "release_date": "2016-02-22T00:00:00.000Z",
       "web_slug": "generations"
     },
     "1729": {
       "card_count": 32,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/generations-radiant-collection?groupId=1729&cardType=cards",
       "name": "Generations: Radiant Collection",
       "release_date": "2016-02-22T00:00:00.000Z",
       "web_slug": "generations-radiant-collection"
     },
     "17674": {
       "card_count": 30,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/silver-tempest-trainer-gallery?groupId=17674&cardType=cards",
       "name": "Silver Tempest Trainer Gallery",
       "release_date": "2022-11-11T00:00:00.000Z",
       "web_slug": "silver-tempest-trainer-gallery"
     },
     "17688": {
       "card_count": 160,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/crown-zenith?groupId=17688&cardType=cards",
       "name": "Crown Zenith",
       "release_date": "2023-01-20T00:00:00.000Z",
       "web_slug": "crown-zenith"
     },
     "17689": {
       "card_count": 70,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/crown-zenith-galarian-gallery?groupId=17689&cardType=cards",
       "name": "Crown Zenith: Galarian Gallery",
       "release_date": "2023-01-20T00:00:00.000Z",
       "web_slug": "crown-zenith-galarian-gallery"
     },
     "1780": {
       "card_count": 125,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/fates-collide?groupId=1780&cardType=cards",
       "name": "Fates Collide",
       "release_date": "2016-05-02T00:00:00.000Z",
       "web_slug": "fates-collide"
     },
     "1815": {
       "card_count": 116,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/steam-siege?groupId=1815&cardType=cards",
       "name": "Steam Siege",
       "release_date": "2016-08-03T00:00:00.000Z",
       "web_slug": "steam-siege"
     },
     "1842": {
       "card_count": 113,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/evolutions?groupId=1842&cardType=cards",
       "name": "Evolutions",
       "release_date": "2016-11-02T00:00:00.000Z",
       "web_slug": "evolutions"
     },
     "1861": {
-      "card_count": 332,
+      "card_count": 331,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/sun-and-moon-promo?groupId=1861&cardType=cards",
       "name": "Sun & Moon Promo",
       "release_date": "2017-02-03T00:00:00.000Z",
       "web_slug": "sun-and-moon-promo"
     },
     "1863": {
       "card_count": 172,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/sun-and-moon-base-set?groupId=1863&cardType=cards",
       "name": "Sun & Moon Base Set",
       "release_date": "2017-02-03T00:00:00.000Z",
       "web_slug": "sun-and-moon-base-set"
     },
     "1919": {
       "card_count": 169,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/guardians-rising?groupId=1919&cardType=cards",
       "name": "Guardians Rising",
       "release_date": "2017-05-05T00:00:00.000Z",
       "web_slug": "guardians-rising"
     },
     "1957": {
       "card_count": 169,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/burning-shadows?groupId=1957&cardType=cards",
       "name": "Burning Shadows",
       "release_date": "2017-08-05T00:00:00.000Z",
       "web_slug": "burning-shadows"
     },
     "2054": {
       "card_count": 78,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/shining-legends?groupId=2054&cardType=cards",
       "name": "Shining Legends",
       "release_date": "2017-10-06T00:00:00.000Z",
       "web_slug": "shining-legends"
     },
     "2071": {
       "card_count": 124,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/crimson-invasion?groupId=2071&cardType=cards",
       "name": "Crimson Invasion",
       "release_date": "2017-11-03T00:00:00.000Z",
       "web_slug": "crimson-invasion"
     },
     "2148": {
       "card_count": 12,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/mcdonald%27s-promos-2017?groupId=2148&cardType=cards",
       "name": "McDonald's Promos 2017",
       "release_date": "2017-08-04T00:00:00.000Z",
       "web_slug": "mcdonald's-promos-2017"
     },
     "2178": {
       "card_count": 173,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/ultra-prism?groupId=2178&cardType=cards",
       "name": "Ultra Prism",
       "release_date": "2018-02-02T00:00:00.000Z",
       "web_slug": "ultra-prism"
     },
     "2209": {
       "card_count": 146,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/forbidden-light?groupId=2209&cardType=cards",
       "name": "Forbidden Light",
       "release_date": "2018-05-04T00:00:00.000Z",
       "web_slug": "forbidden-light"
     },
     "2278": {
       "card_count": 183,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/celestial-storm?groupId=2278&cardType=cards",
       "name": "Celestial Storm",
       "release_date": "2018-08-03T00:00:00.000Z",
       "web_slug": "celestial-storm"
     },
     "22872": {
       "card_count": 314,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/scarlet-and-violet-promo?groupId=22872&cardType=cards",
       "name": "Scarlet & Violet Promo",
       "release_date": "2023-01-01T00:00:00.000Z",
       "web_slug": "scarlet-and-violet-promo"
     },
     "22873": {
       "card_count": 266,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/scarlet-and-violet-base-set?groupId=22873&cardType=cards",
       "name": "Scarlet & Violet Base Set",
       "release_date": "2023-03-31T00:00:00.000Z",
       "web_slug": "scarlet-and-violet-base-set"
     },
     "2295": {
       "card_count": 78,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/dragon-majesty?groupId=2295&cardType=cards",
       "name": "Dragon Majesty",
       "release_date": "2018-09-07T00:00:00.000Z",
       "web_slug": "dragon-majesty"
     },
     "23120": {
       "card_count": 279,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/paldea-evolved?groupId=23120&cardType=cards",
       "name": "Paldea Evolved",
       "release_date": "2023-06-09T00:00:00.000Z",
       "web_slug": "paldea-evolved"
     },
     "23228": {
       "card_count": 230,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/obsidian-flames?groupId=23228&cardType=cards",
       "name": "Obsidian Flames",
       "release_date": "2023-08-11T00:00:00.000Z",
       "web_slug": "obsidian-flames"
     },
     "23237": {
       "card_count": 215,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/sv-151?groupId=23237&cardType=cards",
       "name": "SV: 151",
       "release_date": "2023-09-22T00:00:00.000Z",
       "web_slug": "sv-151"
     },
     "23266": {
       "card_count": 30,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/trick-or-trade-booster-bundle-2023?groupId=23266&cardType=cards",
       "name": "Trick or Trade BOOster Bundle 2023",
       "release_date": "2023-09-01T00:00:00.000Z",
       "web_slug": "trick-or-trade-booster-bundle-2023"
     },
     "2328": {
       "card_count": 236,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/lost-thunder?groupId=2328&cardType=cards",
       "name": "Lost Thunder",
       "release_date": "2018-11-02T00:00:00.000Z",
       "web_slug": "lost-thunder"
     },
     "23286": {
       "card_count": 266,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/paradox-rift?groupId=23286&cardType=cards",
       "name": "Paradox Rift",
       "release_date": "2023-11-03T00:00:00.000Z",
       "web_slug": "paradox-rift"
     },
     "23306": {
       "card_count": 15,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/mcdonald%27s-promos-2023?groupId=23306&cardType=cards",
       "name": "McDonald's Promos 2023",
       "release_date": "2023-08-08T00:00:00.000Z",
       "web_slug": "mcdonald's-promos-2023"
     },
     "23353": {
       "card_count": 245,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/paldean-fates?groupId=23353&cardType=cards",
       "name": "Paldean Fates",
       "release_date": "2024-01-26T00:00:00.000Z",
       "web_slug": "paldean-fates"
     },
     "23381": {
       "card_count": 218,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/temporal-forces?groupId=23381&cardType=cards",
       "name": "Temporal Forces",
       "release_date": "2024-03-22T00:00:00.000Z",
       "web_slug": "temporal-forces"
     },
     "23473": {
       "card_count": 226,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/twilight-masquerade?groupId=23473&cardType=cards",
       "name": "Twilight Masquerade",
       "release_date": "2024-05-24T00:00:00.000Z",
       "web_slug": "twilight-masquerade"
     },
     "23529": {
       "card_count": 107,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/shrouded-fable?groupId=23529&cardType=cards",
       "name": "Shrouded Fable",
       "release_date": "2024-08-02T00:00:00.000Z",
       "web_slug": "shrouded-fable"
     },
     "23537": {
       "card_count": 183,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/stellar-crown?groupId=23537&cardType=cards",
       "name": "Stellar Crown",
       "release_date": "2024-09-13T00:00:00.000Z",
       "web_slug": "stellar-crown"
     },
     "23561": {
       "card_count": 30,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/trick-or-trade-booster-bundle-2024?groupId=23561&cardType=cards",
       "name": "Trick or Trade BOOster Bundle 2024",
       "release_date": "2024-09-01T00:00:00.000Z",
       "web_slug": "trick-or-trade-booster-bundle-2024"
     },
     "2364": {
       "card_count": 12,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/mcdonald%27s-promos-2018?groupId=2364&cardType=cards",
       "name": "McDonald's Promos 2018",
       "release_date": "2018-10-09T00:00:00.000Z",
       "web_slug": "mcdonald's-promos-2018"
     },
     "23651": {
       "card_count": 252,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/surging-sparks?groupId=23651&cardType=cards",
       "name": "Surging Sparks",
       "release_date": "2024-11-08T00:00:00.000Z",
       "web_slug": "surging-sparks"
     },
     "2377": {
       "card_count": 205,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/team-up?groupId=2377&cardType=cards",
       "name": "Team Up",
       "release_date": "2019-02-01T00:00:00.000Z",
       "web_slug": "team-up"
     },
     "23821": {
       "card_count": 347,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/prismatic-evolutions?groupId=23821&cardType=cards",
       "name": "Prismatic Evolutions",
       "release_date": "2025-01-17T00:00:00.000Z",
       "web_slug": "prismatic-evolutions"
     },
     "24073": {
       "card_count": 190,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/journey-together?groupId=24073&cardType=cards",
       "name": "Journey Together",
       "release_date": "2025-03-28T00:00:00.000Z",
       "web_slug": "journey-together"
     },
     "2409": {
       "card_count": 18,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/detective-pikachu?groupId=2409&cardType=cards",
       "name": "Detective Pikachu",
       "release_date": "2019-03-29T00:00:00.000Z",
       "web_slug": "detective-pikachu"
     },
     "24163": {
       "card_count": 15,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/mcdonald%27s-promos-2024?groupId=24163&cardType=cards",
       "name": "McDonald's Promos 2024",
       "release_date": "2024-08-13T00:00:00.000Z",
       "web_slug": "mcdonald's-promos-2024"
     },
     "2420": {
       "card_count": 234,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/unbroken-bonds?groupId=2420&cardType=cards",
       "name": "Unbroken Bonds",
       "release_date": "2019-05-03T00:00:00.000Z",
       "web_slug": "unbroken-bonds"
     },
     "24269": {
       "card_count": 244,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/destined-rivals?groupId=24269&cardType=cards",
       "name": "Destined Rivals",
       "release_date": "2025-05-30T00:00:00.000Z",
       "web_slug": "destined-rivals"
     },
     "24325": {
       "card_count": 324,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/black-bolt?groupId=24325&cardType=cards",
       "name": "Black Bolt",
       "release_date": "2025-07-18T00:00:00.000Z",
       "web_slug": "black-bolt"
     },
     "24326": {
       "card_count": 325,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/white-flare?groupId=24326&cardType=cards",
       "name": "White Flare",
       "release_date": "2025-07-18T00:00:00.000Z",
       "web_slug": "white-flare"
     },
     "24380": {
       "card_count": 188,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/mega-evolution?groupId=24380&cardType=cards",
       "name": "Mega Evolution",
       "release_date": "2025-09-26T00:00:00.000Z",
       "web_slug": "mega-evolution"
     },
     "24448": {
       "card_count": 130,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/phantasmal-flames?groupId=24448&cardType=cards",
       "name": "Phantasmal Flames",
       "release_date": "2025-11-14T00:00:00.000Z",
       "web_slug": "phantasmal-flames"
     },
     "24451": {
       "card_count": 155,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/mega-evolution-promos?groupId=24451&cardType=cards",
       "name": "Mega Evolution Promos",
       "release_date": "2025-09-26T00:00:00.000Z",
       "web_slug": "mega-evolution-promos"
     },
     "24541": {
       "card_count": 575,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/ascended-heroes?groupId=24541&cardType=cards",
       "name": "Ascended Heroes",
       "release_date": "2026-01-30T00:00:00.000Z",
       "web_slug": "ascended-heroes"
     },
     "24587": {
       "card_count": 124,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/perfect-order?groupId=24587&cardType=cards",
       "name": "Perfect Order",
       "release_date": "2026-03-27T00:00:00.000Z",
       "web_slug": "perfect-order"
     },
     "2464": {
       "card_count": 258,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/unified-minds?groupId=2464&cardType=cards",
       "name": "Unified Minds",
       "release_date": "2019-08-02T00:00:00.000Z",
       "web_slug": "unified-minds"
     },
     "24655": {
       "card_count": 122,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/chaos-rising?groupId=24655&cardType=cards",
       "name": "Chaos Rising",
       "release_date": "2026-05-22T00:00:00.000Z",
       "web_slug": "chaos-rising"
     },
     "24688": {
       "card_count": 120,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/pitch-black?groupId=24688&cardType=cards",
       "name": "Pitch Black",
       "release_date": "2026-07-17T00:00:00.000Z",
       "web_slug": "pitch-black"
     },
     "24722": {
       "card_count": 161,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/30th-celebration?groupId=24722&cardType=cards",
       "name": "30th Celebration",
       "release_date": "2026-09-16T00:00:00.000Z",
       "web_slug": "30th-celebration"
     },
     "2480": {
       "card_count": 69,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/hidden-fates?groupId=2480&cardType=cards",
       "name": "Hidden Fates",
       "release_date": "2019-08-23T00:00:00.000Z",
       "web_slug": "hidden-fates"
     },
     "24831": {
       "card_count": 141,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/delta-reign?groupId=24831&cardType=cards",
       "name": "Delta Reign",
       "release_date": "2026-11-06T00:00:00.000Z",
       "web_slug": "delta-reign"
     },
     "24837": {
       "card_count": 30,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/30th-celebration-classic-collection?groupId=24837&cardType=cards",
       "name": "30th Celebration: Classic Collection",
       "release_date": "2026-09-16T00:00:00.000Z",
       "web_slug": "30th-celebration-classic-collection"
     },
     "24938": {
       "card_count": 15,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/mcdonald%27s-promos-2026?groupId=24938&cardType=cards",
       "name": "McDonald's Promos 2026",
       "release_date": "2026-11-10T00:00:00.000Z",
       "web_slug": "mcdonald's-promos-2026"
     },
     "2534": {
       "card_count": 271,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/cosmic-eclipse?groupId=2534&cardType=cards",
       "name": "Cosmic Eclipse",
       "release_date": "2019-11-01T00:00:00.000Z",
       "web_slug": "cosmic-eclipse"
     },
     "2545": {
       "card_count": 352,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/sword-and-shield-promo?groupId=2545&cardType=cards",
       "name": "Sword & Shield Promo",
       "release_date": "2019-11-15T00:00:00.000Z",
       "web_slug": "sword-and-shield-promo"
     },
     "2555": {
       "card_count": 12,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/mcdonald%27s-promos-2019?groupId=2555&cardType=cards",
       "name": "McDonald's Promos 2019",
       "release_date": "2019-10-01T00:00:00.000Z",
       "web_slug": "mcdonald's-promos-2019"
     },
     "2585": {
       "card_count": 225,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/sword-and-shield-base-set?groupId=2585&cardType=cards",
       "name": "Sword & Shield Base Set",
       "release_date": "2020-02-07T00:00:00.000Z",
       "web_slug": "sword-and-shield-base-set"
     },
     "2594": {
       "card_count": 94,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/hidden-fates-shiny-vault?groupId=2594&cardType=cards",
       "name": "Hidden Fates: Shiny Vault",
       "release_date": "2019-08-23T00:00:00.000Z",
       "web_slug": "hidden-fates-shiny-vault"
     },
     "2626": {
       "card_count": 209,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/rebel-clash?groupId=2626&cardType=cards",
       "name": "Rebel Clash",
       "release_date": "2020-05-01T00:00:00.000Z",
       "web_slug": "rebel-clash"
     },
     "2675": {
       "card_count": 201,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/darkness-ablaze?groupId=2675&cardType=cards",
       "name": "Darkness Ablaze",
       "release_date": "2020-08-14T00:00:00.000Z",
       "web_slug": "darkness-ablaze"
     },
     "2685": {
       "card_count": 80,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/champion%27s-path?groupId=2685&cardType=cards",
       "name": "Champion's Path",
       "release_date": "2020-09-25T00:00:00.000Z",
       "web_slug": "champion's-path"
     },
     "2701": {
       "card_count": 203,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/vivid-voltage?groupId=2701&cardType=cards",
       "name": "Vivid Voltage",
       "release_date": "2020-11-13T00:00:00.000Z",
       "web_slug": "vivid-voltage"
     },
     "2754": {
       "card_count": 73,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/shining-fates?groupId=2754&cardType=cards",
       "name": "Shining Fates",
       "release_date": "2021-02-19T00:00:00.000Z",
       "web_slug": "shining-fates"
     },
     "2765": {
       "card_count": 183,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/battle-styles?groupId=2765&cardType=cards",
       "name": "Battle Styles",
       "release_date": "2021-03-19T00:00:00.000Z",
       "web_slug": "battle-styles"
     },
     "2781": {
       "card_count": 122,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/shining-fates-shiny-vault?groupId=2781&cardType=cards",
       "name": "Shining Fates: Shiny Vault",
       "release_date": "2021-02-19T00:00:00.000Z",
       "web_slug": "shining-fates-shiny-vault"
     },
     "2782": {
       "card_count": 25,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/mcdonald%27s-25th-anniversary-promos?groupId=2782&cardType=cards",
       "name": "McDonald's 25th Anniversary Promos",
       "release_date": "2021-02-09T00:00:00.000Z",
       "web_slug": "mcdonald's-25th-anniversary-promos"
     },
     "2807": {
       "card_count": 233,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/chilling-reign?groupId=2807&cardType=cards",
       "name": "Chilling Reign",
       "release_date": "2021-06-18T00:00:00.000Z",
       "web_slug": "chilling-reign"
     },
     "2848": {
       "card_count": 237,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/evolving-skies?groupId=2848&cardType=cards",
       "name": "Evolving Skies",
       "release_date": "2021-08-27T00:00:00.000Z",
       "web_slug": "evolving-skies"
     },
     "2867": {
       "card_count": 25,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/celebrations?groupId=2867&cardType=cards",
       "name": "Celebrations",
       "release_date": "2021-10-08T00:00:00.000Z",
       "web_slug": "celebrations"
     },
     "2906": {
       "card_count": 284,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/fusion-strike?groupId=2906&cardType=cards",
       "name": "Fusion Strike",
       "release_date": "2021-11-12T00:00:00.000Z",
       "web_slug": "fusion-strike"
     },
     "2931": {
       "card_count": 25,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/celebrations-classic-collection?groupId=2931&cardType=cards",
       "name": "Celebrations: Classic Collection",
       "release_date": "2021-10-08T00:00:00.000Z",
       "web_slug": "celebrations-classic-collection"
     },
     "2948": {
       "card_count": 194,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/brilliant-stars?groupId=2948&cardType=cards",
       "name": "Brilliant Stars",
       "release_date": "2022-02-25T00:00:00.000Z",
       "web_slug": "brilliant-stars"
     },
     "3020": {
       "card_count": 30,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/brilliant-stars-trainer-gallery?groupId=3020&cardType=cards",
       "name": "Brilliant Stars Trainer Gallery",
       "release_date": "2022-02-25T00:00:00.000Z",
       "web_slug": "brilliant-stars-trainer-gallery"
     },
     "3040": {
       "card_count": 216,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/astral-radiance?groupId=3040&cardType=cards",
       "name": "Astral Radiance",
       "release_date": "2022-05-27T00:00:00.000Z",
       "web_slug": "astral-radiance"
     },
     "3064": {
       "card_count": 91,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/pokemon-go?groupId=3064&cardType=cards",
       "name": "Pokemon Go",
       "release_date": "2022-07-01T00:00:00.000Z",
       "web_slug": "pokemon-go"
     },
     "3068": {
       "card_count": 30,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/astral-radiance-trainer-gallery?groupId=3068&cardType=cards",
       "name": "Astral Radiance Trainer Gallery",
       "release_date": "2022-05-27T00:00:00.000Z",
       "web_slug": "astral-radiance-trainer-gallery"
     },
     "3087": {
       "card_count": 12,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/mcdonald%27s-promos-2016?groupId=3087&cardType=cards",
       "name": "McDonald's Promos 2016",
       "release_date": "2016-08-01T00:00:00.000Z",
       "web_slug": "mcdonald's-promos-2016"
     },
     "3118": {
       "card_count": 217,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/lost-origin?groupId=3118&cardType=cards",
       "name": "Lost Origin",
       "release_date": "2022-09-09T00:00:00.000Z",
       "web_slug": "lost-origin"
     },
     "3150": {
       "card_count": 15,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/mcdonald%27s-promos-2022?groupId=3150&cardType=cards",
       "name": "McDonald's Promos 2022",
       "release_date": "2022-08-09T00:00:00.000Z",
       "web_slug": "mcdonald's-promos-2022"
     },
     "3170": {
       "card_count": 215,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/silver-tempest?groupId=3170&cardType=cards",
       "name": "Silver Tempest",
       "release_date": "2022-11-11T00:00:00.000Z",
       "web_slug": "silver-tempest"
     },
     "3172": {
       "card_count": 30,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/lost-origin-trainer-gallery?groupId=3172&cardType=cards",
       "name": "Lost Origin Trainer Gallery",
       "release_date": "2022-09-09T00:00:00.000Z",
       "web_slug": "lost-origin-trainer-gallery"
     },
     "3179": {
       "card_count": 30,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/trick-or-trade-booster-bundle?groupId=3179&cardType=cards",
       "name": "Trick or Trade BOOster Bundle",
       "release_date": "2022-09-01T00:00:00.000Z",
       "web_slug": "trick-or-trade-booster-bundle"
     },
     "604": {
       "card_count": 101,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/base-set-unlimited?groupId=604&cardType=cards",
       "name": "Base Set (Unlimited)",
       "release_date": "1999-01-09T00:00:00.000Z",
       "web_slug": "base-set-unlimited"
     },
     "605": {
       "card_count": 130,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/base-set-2?groupId=605&cardType=cards",
       "name": "Base Set 2",
       "release_date": "2000-02-24T00:00:00.000Z",
       "web_slug": "base-set-2"
     },
     "630": {
       "card_count": 62,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/fossil?groupId=630&cardType=cards",
       "name": "Fossil",
       "release_date": "1999-10-10T00:00:00.000Z",
       "web_slug": "fossil"
     },
     "635": {
       "card_count": 64,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/jungle?groupId=635&cardType=cards",
       "name": "Jungle",
       "release_date": "1999-06-16T00:00:00.000Z",
       "web_slug": "jungle"
     },
     "648": {
       "card_count": 18,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/southern-islands?groupId=648&cardType=cards",
       "name": "Southern Islands",
       "release_date": "2001-07-31T00:00:00.000Z",
       "web_slug": "southern-islands"
@@ -1078,1218 +1257,1421 @@
   "japanese": {
     "1000000": {
       "card_count": 127,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/star-birth?groupId=1000000&cardType=cards",
       "name": "Star Birth",
       "release_date": "2022-01-14T00:00:00.000Z",
       "web_slug": "star-birth"
     },
     "1000001": {
       "card_count": 524,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/start-deck-100?groupId=1000001&cardType=cards",
       "name": "Start Deck 100",
       "release_date": "2021-12-17T00:00:00.000Z",
       "web_slug": "start-deck-100"
     },
     "1000005": {
       "card_count": 403,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/vmax-climax?groupId=1000005&cardType=cards",
       "name": "VMAX Climax",
       "release_date": "2021-12-03T00:00:00.000Z",
       "web_slug": "vmax-climax"
     },
     "1000006": {
       "card_count": 41,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/25th-anniversary-promo-jp?groupId=1000006&cardType=cards",
       "name": "25th Anniversary Promo (JP)",
       "release_date": "2021-10-22T00:00:00.000Z",
       "web_slug": "25th-anniversary-promo-jp"
     },
     "1000007": {
       "card_count": 55,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/25th-anniversary?groupId=1000007&cardType=cards",
       "name": "25th Anniversary",
       "release_date": "2021-10-22T00:00:00.000Z",
       "web_slug": "25th-anniversary"
     },
     "1000008": {
       "card_count": 101,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/eevee-heroes?groupId=1000008&cardType=cards",
       "name": "Eevee Heroes",
       "release_date": "2021-05-28T00:00:00.000Z",
       "web_slug": "eevee-heroes"
     },
     "1000010": {
       "card_count": 102,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/base-set-japanese?groupId=1000010&cardType=cards",
       "name": "Base Set (Japanese)",
       "release_date": "1996-10-20T00:00:00.000Z",
       "web_slug": "base-set-japanese"
     },
     "1000011": {
       "card_count": 48,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/jungle-japanese?groupId=1000011&cardType=cards",
       "name": "Jungle (Japanese)",
       "release_date": "1997-03-05T00:00:00.000Z",
       "web_slug": "jungle-japanese"
     },
     "1000012": {
       "card_count": 48,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/fossil-japanese?groupId=1000012&cardType=cards",
       "name": "Fossil (Japanese)",
       "release_date": "1997-06-21T00:00:00.000Z",
       "web_slug": "fossil-japanese"
     },
     "1000013": {
       "card_count": 65,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/team-rocket-japanese?groupId=1000013&cardType=cards",
       "name": "Team Rocket (Japanese)",
       "release_date": "1997-11-21T00:00:00.000Z",
       "web_slug": "team-rocket-japanese"
     },
     "1000014": {
       "card_count": 340,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/shiny-star-v?groupId=1000014&cardType=cards",
       "name": "Shiny Star V",
       "release_date": "2020-11-20T00:00:00.000Z",
       "web_slug": "shiny-star-v"
     },
     "1000015": {
       "card_count": 375,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/ultra-shiny-gx?groupId=1000015&cardType=cards",
       "name": "Ultra Shiny GX",
       "release_date": "2018-11-02T00:00:00.000Z",
       "web_slug": "ultra-shiny-gx"
     },
     "1000016": {
       "card_count": 235,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/tag-team-gx-all-stars?groupId=1000016&cardType=cards",
       "name": "Tag Team GX All Stars",
       "release_date": "2019-10-04T00:00:00.000Z",
       "web_slug": "tag-team-gx-all-stars"
     },
     "1000017": {
       "card_count": 96,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/gym-heroes-japanese?groupId=1000017&cardType=cards",
       "name": "Gym Heroes (Japanese)",
       "release_date": "1998-10-24T00:00:00.000Z",
       "web_slug": "gym-heroes-japanese"
     },
     "1000018": {
       "card_count": 98,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/gym-challenge-japanese?groupId=1000018&cardType=cards",
       "name": "Gym Challenge (Japanese)",
       "release_date": "1999-06-25T00:00:00.000Z",
       "web_slug": "gym-challenge-japanese"
     },
     "1000019": {
       "card_count": 137,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/battle-region?groupId=1000019&cardType=cards",
       "name": "Battle Region",
       "release_date": "2022-02-25T00:00:00.000Z",
       "web_slug": "battle-region"
     },
     "1000020": {
       "card_count": 113,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/neo-destiny-japanese?groupId=1000020&cardType=cards",
       "name": "Neo Destiny (Japanese)",
       "release_date": "2000-02-04T00:00:00.000Z",
       "web_slug": "neo-destiny-japanese"
     },
     "1000021": {
       "card_count": 57,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/neo-revelation-japanese?groupId=1000021&cardType=cards",
       "name": "Neo Revelation (Japanese)",
       "release_date": "2000-11-23T00:00:00.000Z",
       "web_slug": "neo-revelation-japanese"
     },
     "1000022": {
       "card_count": 57,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/neo-discovery-japanese?groupId=1000022&cardType=cards",
       "name": "Neo Discovery (Japanese)",
       "release_date": "2000-07-09T00:00:00.000Z",
       "web_slug": "neo-discovery-japanese"
     },
     "1000023": {
       "card_count": 96,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/neo-genesis-japanese?groupId=1000023&cardType=cards",
       "name": "Neo Genesis (Japanese)",
       "release_date": "2000-02-27T00:00:00.000Z",
       "web_slug": "neo-genesis-japanese"
     },
     "1000024": {
       "card_count": 104,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/pokemon-go-japanese?groupId=1000024&cardType=cards",
       "name": "Pokemon GO (Japanese)",
       "release_date": "2022-06-17T00:00:00.000Z",
       "web_slug": "pokemon-go-japanese"
     },
     "1000025": {
       "card_count": 8,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/eevee-heroes-vmax-special-set?groupId=1000025&cardType=cards",
       "name": "Eevee Heroes VMAX Special Set",
       "release_date": "2021-06-04T00:00:00.000Z",
       "web_slug": "eevee-heroes-vmax-special-set"
     },
     "1000026": {
       "card_count": 86,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/explosive-flame-walker?groupId=1000026&cardType=cards",
       "name": "Explosive Flame Walker",
       "release_date": "2020-04-10T00:00:00.000Z",
       "web_slug": "explosive-flame-walker"
     },
     "1000027": {
       "card_count": 127,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/lost-abyss?groupId=1000027&cardType=cards",
       "name": "Lost Abyss",
       "release_date": "2022-07-15T00:00:00.000Z",
       "web_slug": "lost-abyss"
     },
     "1000028": {
       "card_count": 148,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/dark-phantasma?groupId=1000028&cardType=cards",
       "name": "Dark Phantasma",
       "release_date": "2022-05-13T00:00:00.000Z",
       "web_slug": "dark-phantasma"
     },
     "1000029": {
       "card_count": 69,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/gg-end?groupId=1000029&cardType=cards",
       "name": "GG End",
       "release_date": "2019-04-05T00:00:00.000Z",
       "web_slug": "gg-end"
     },
     "1000030": {
       "card_count": 88,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/time-gazer?groupId=1000030&cardType=cards",
       "name": "Time Gazer",
       "release_date": "2022-04-08T00:00:00.000Z",
       "web_slug": "time-gazer"
     },
     "1000031": {
       "card_count": 88,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/space-juggler?groupId=1000031&cardType=cards",
       "name": "Space Juggler",
       "release_date": "2022-04-08T00:00:00.000Z",
       "web_slug": "space-juggler"
     },
     "1000032": {
       "card_count": 129,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/fusion-arts?groupId=1000032&cardType=cards",
       "name": "Fusion Arts",
       "release_date": "2021-09-24T00:00:00.000Z",
       "web_slug": "fusion-arts"
     },
     "1000033": {
       "card_count": 90,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/towering-perfection%2Cperfect-skyscraper?groupId=1000033&cardType=cards",
       "name": "(Towering Perfection,Perfect Skyscraper)",
       "release_date": "2021-07-09T00:00:00.000Z",
       "web_slug": "towering-perfection,perfect-skyscraper"
     },
     "1000034": {
       "card_count": 96,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/matchless-fighter?groupId=1000034&cardType=cards",
       "name": "Matchless Fighter",
       "release_date": "2021-04-23T00:00:00.000Z",
       "web_slug": "matchless-fighter"
     },
     "1000039": {
       "card_count": 83,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/ex-hidden-legends-japanese?groupId=1000039&cardType=cards",
       "name": "EX Hidden Legends (Japanese)",
       "release_date": "2024-01-16T00:00:00.000Z",
       "web_slug": "ex-hidden-legends-japanese"
     },
     "1000041": {
       "card_count": 85,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/rocket-gang-strikes-back?groupId=1000041&cardType=cards",
       "name": "Rocket Gang Strikes Back",
       "release_date": "1997-07-08T00:00:00.000Z",
       "web_slug": "rocket-gang-strikes-back"
     },
     "1000045": {
       "card_count": 86,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/ex-legend-maker-japanese?groupId=1000045&cardType=cards",
       "name": "EX Legend Maker (Japanese)",
       "release_date": "2005-06-30T00:00:00.000Z",
       "web_slug": "ex-legend-maker-japanese"
     },
     "1000051": {
       "card_count": 32,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/pokekyun?groupId=1000051&cardType=cards",
       "name": "Pokekyun",
       "release_date": "2016-01-29T00:00:00.000Z",
       "web_slug": "pokekyun"
     },
     "1000052": {
       "card_count": 95,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/jet-black-geist?groupId=1000052&cardType=cards",
       "name": "Jet Black Geist",
       "release_date": "2021-06-18T00:00:00.000Z",
       "web_slug": "jet-black-geist"
     },
     "1000053": {
       "card_count": 116,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/double-blaze?groupId=1000053&cardType=cards",
       "name": "Double Blaze",
       "release_date": "2019-03-01T00:00:00.000Z",
       "web_slug": "double-blaze"
     },
     "1000054": {
       "card_count": 69,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/sky-legend?groupId=1000054&cardType=cards",
       "name": "Sky Legend",
       "release_date": "2019-04-26T00:00:00.000Z",
       "web_slug": "sky-legend"
     },
     "1000055": {
       "card_count": 115,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/miracle-twins?groupId=1000055&cardType=cards",
       "name": "Miracle Twins",
       "release_date": "2019-07-05T00:00:00.000Z",
       "web_slug": "miracle-twins"
     },
     "1000056": {
       "card_count": 80,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/remix-bout?groupId=1000056&cardType=cards",
       "name": "Remix Bout",
       "release_date": "2019-09-13T00:00:00.000Z",
       "web_slug": "remix-bout"
     },
     "1000057": {
       "card_count": 75,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/dream-league?groupId=1000057&cardType=cards",
       "name": "Dream League",
       "release_date": "2019-08-02T00:00:00.000Z",
       "web_slug": "dream-league"
     },
     "1000058": {
       "card_count": 117,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/alter-genesis?groupId=1000058&cardType=cards",
       "name": "Alter Genesis",
       "release_date": "2019-09-06T00:00:00.000Z",
       "web_slug": "alter-genesis"
     },
     "1000059": {
       "card_count": 90,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/blue-sky-stream?groupId=1000059&cardType=cards",
       "name": "Blue Sky Stream",
       "release_date": "2021-07-09T00:00:00.000Z",
       "web_slug": "blue-sky-stream"
     },
     "1000060": {
       "card_count": 119,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/incandescent-arcana?groupId=1000060&cardType=cards",
       "name": "Incandescent Arcana",
       "release_date": "2022-09-02T00:00:00.000Z",
       "web_slug": "incandescent-arcana"
     },
     "1000061": {
       "card_count": 65,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/red-flash?groupId=1000061&cardType=cards",
       "name": "Red Flash",
       "release_date": "2025-03-13T00:00:00.000Z",
       "web_slug": "red-flash"
     },
     "1000062": {
       "card_count": 118,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/tag-bolt?groupId=1000062&cardType=cards",
       "name": "Tag Bolt",
       "release_date": "2018-12-07T00:00:00.000Z",
       "web_slug": "tag-bolt"
     },
     "1000063": {
       "card_count": 95,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/silver-lance?groupId=1000063&cardType=cards",
       "name": "Silver Lance",
       "release_date": "2021-04-23T00:00:00.000Z",
       "web_slug": "silver-lance"
     },
     "1000064": {
       "card_count": 94,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/legendary-heartbeat?groupId=1000064&cardType=cards",
       "name": "Legendary Heartbeat",
       "release_date": "2020-07-10T00:00:00.000Z",
       "web_slug": "legendary-heartbeat"
     },
     "1000065": {
       "card_count": 91,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/rapid-strike-master?groupId=1000065&cardType=cards",
       "name": "Rapid Strike Master",
       "release_date": "2021-01-22T00:00:00.000Z",
       "web_slug": "rapid-strike-master"
     },
     "1000066": {
       "card_count": 91,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/single-strike-master?groupId=1000066&cardType=cards",
       "name": "Single Strike Master",
       "release_date": "2021-01-22T00:00:00.000Z",
       "web_slug": "single-strike-master"
     },
     "1000067": {
       "card_count": 121,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/amazing-volt?groupId=1000067&cardType=cards",
       "name": "Amazing Volt",
       "release_date": "2020-09-18T00:00:00.000Z",
       "web_slug": "amazing-volt"
     },
     "1000068": {
       "card_count": 115,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/rebellion-crash?groupId=1000068&cardType=cards",
       "name": "Rebellion Crash",
       "release_date": "2020-02-07T00:00:00.000Z",
       "web_slug": "rebellion-crash"
     },
     "1000069": {
       "card_count": 86,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/vmax-rising?groupId=1000069&cardType=cards",
       "name": "VMAX Rising",
       "release_date": "2020-08-07T00:00:00.000Z",
       "web_slug": "vmax-rising"
     },
     "1000070": {
       "card_count": 119,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/infinity-zone?groupId=1000070&cardType=cards",
       "name": "Infinity Zone",
       "release_date": "2020-06-05T00:00:00.000Z",
       "web_slug": "infinity-zone"
     },
     "1000071": {
       "card_count": 25,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/detective-pikachu?groupId=1000071&cardType=cards",
       "name": "Detective Pikachu",
       "release_date": "2019-04-26T00:00:00.000Z",
       "web_slug": "detective-pikachu"
     },
     "1000072": {
       "card_count": 75,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/shield?groupId=1000072&cardType=cards",
       "name": "Shield",
       "release_date": "2019-12-06T00:00:00.000Z",
       "web_slug": "shield"
     },
     "1000073": {
       "card_count": 75,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/sword?groupId=1000073&cardType=cards",
       "name": "Sword",
       "release_date": "2019-12-06T00:00:00.000Z",
       "web_slug": "sword"
     },
     "1000075": {
       "card_count": 69,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/full-metal-wall?groupId=1000075&cardType=cards",
       "name": "Full Metal Wall",
       "release_date": "2019-02-01T00:00:00.000Z",
       "web_slug": "full-metal-wall"
     },
     "1000076": {
       "card_count": 66,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/dragon-storm?groupId=1000076&cardType=cards",
       "name": "Dragon Storm",
       "release_date": "2018-02-02T00:00:00.000Z",
       "web_slug": "dragon-storm"
     },
     "1000077": {
       "card_count": 65,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/cold-flare?groupId=1000077&cardType=cards",
       "name": "Cold Flare",
       "release_date": "2012-06-15T00:00:00.000Z",
       "web_slug": "cold-flare"
     },
     "1000078": {
       "card_count": 76,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/dark-rush?groupId=1000078&cardType=cards",
       "name": "Dark Rush",
       "release_date": "2012-06-15T00:00:00.000Z",
       "web_slug": "dark-rush"
     },
     "1000080": {
       "card_count": 58,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/thunder-knuckle?groupId=1000080&cardType=cards",
       "name": "Thunder Knuckle",
       "release_date": "2013-02-15T00:00:00.000Z",
       "web_slug": "thunder-knuckle"
     },
     "1000081": {
       "card_count": 65,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/freeze-bolt?groupId=1000081&cardType=cards",
       "name": "Freeze Bolt",
       "release_date": "2012-07-13T00:00:00.000Z",
       "web_slug": "freeze-bolt"
     },
     "1000082": {
       "card_count": 79,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/plasma-gale?groupId=1000082&cardType=cards",
       "name": "Plasma Gale",
       "release_date": "2012-09-14T00:00:00.000Z",
       "web_slug": "plasma-gale"
     },
     "1000083": {
       "card_count": 58,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/spiral-force?groupId=1000083&cardType=cards",
       "name": "Spiral Force",
       "release_date": "2012-12-14T00:00:00.000Z",
       "web_slug": "spiral-force"
     },
     "1000084": {
       "card_count": 55,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/dragon-blade?groupId=1000084&cardType=cards",
       "name": "Dragon Blade",
       "release_date": "2012-03-16T00:00:00.000Z",
       "web_slug": "dragon-blade"
     },
     "1000085": {
       "card_count": 92,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/town-on-no-map?groupId=1000085&cardType=cards",
       "name": "Town on No Map",
       "release_date": "2002-10-15T00:00:00.000Z",
       "web_slug": "town-on-no-map"
     },
     "1000086": {
       "card_count": 111,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/burst-impact?groupId=1000086&cardType=cards",
       "name": "Burst Impact",
       "release_date": "2017-10-20T00:00:00.000Z",
       "web_slug": "burst-impact"
     },
     "1000088": {
       "card_count": 70,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/night-unison?groupId=1000088&cardType=cards",
       "name": "Night Unison",
       "release_date": "2019-01-11T00:00:00.000Z",
       "web_slug": "night-unison"
     },
     "1000089": {
       "card_count": 65,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/dark-order?groupId=1000089&cardType=cards",
       "name": "Dark Order",
       "release_date": "2019-02-01T00:00:00.000Z",
       "web_slug": "dark-order"
     },
     "1000090": {
       "card_count": 108,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/scarlet-ex?groupId=1000090&cardType=cards",
       "name": "Scarlet ex",
       "release_date": "2023-01-20T00:00:00.000Z",
       "web_slug": "scarlet-ex"
     },
     "1000091": {
       "card_count": 151,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/pokemon-vs?groupId=1000091&cardType=cards",
       "name": "Pokemon VS",
       "release_date": "2001-07-19T00:00:00.000Z",
       "web_slug": "pokemon-vs"
     },
     "1000092": {
       "card_count": 73,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/collection-sun?groupId=1000092&cardType=cards",
       "name": "Collection Sun",
       "release_date": "2016-12-09T00:00:00.000Z",
       "web_slug": "collection-sun"
     },
     "1000093": {
       "card_count": 73,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/collection-moon?groupId=1000093&cardType=cards",
       "name": "Collection Moon",
       "release_date": "2016-12-09T00:00:00.000Z",
       "web_slug": "collection-moon"
     },
     "1000094": {
       "card_count": 112,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/charisma-of-the-cracked-sky%2C-sky-splitting-charisma?groupId=1000094&cardType=cards",
       "name": "(Charisma of the Cracked Sky, Sky Splitting Charisma)",
       "release_date": "2018-08-03T00:00:00.000Z",
       "web_slug": "charisma-of-the-cracked-sky,-sky-splitting-charisma"
     },
     "1000095": {
       "card_count": 97,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/bandit-ring?groupId=1000095&cardType=cards",
       "name": "Bandit Ring",
       "release_date": "2015-06-20T00:00:00.000Z",
       "web_slug": "bandit-ring"
     },
     "1000096": {
       "card_count": 125,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/gx-battle-boost?groupId=1000096&cardType=cards",
       "name": "GX Battle Boost",
       "release_date": "2017-10-20T00:00:00.000Z",
       "web_slug": "gx-battle-boost"
     },
     "1000098": {
       "card_count": 62,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/ultradimensional%2Ctransdimensional-beasts?groupId=1000098&cardType=cards",
       "name": "(Ultradimensional,Transdimensional) Beasts",
       "release_date": "2018-05-04T00:00:00.000Z",
       "web_slug": "ultradimensional,transdimensional-beasts"
     },
     "1000099": {
       "card_count": 103,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/20th-anniversary?groupId=1000099&cardType=cards",
       "name": "20th Anniversary",
       "release_date": "2016-10-16T00:00:00.000Z",
       "web_slug": "20th-anniversary"
     },
     "1000100": {
       "card_count": 125,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/paradigm-trigger?groupId=1000100&cardType=cards",
       "name": "Paradigm Trigger",
       "release_date": "2022-10-21T00:00:00.000Z",
       "web_slug": "paradigm-trigger"
     },
     "1000101": {
       "card_count": 73,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/thunderclap-spark?groupId=1000101&cardType=cards",
       "name": "Thunderclap Spark",
       "release_date": "2018-07-06T00:00:00.000Z",
       "web_slug": "thunderclap-spark"
     },
     "1000102": {
       "card_count": 63,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/fairy-rise?groupId=1000102&cardType=cards",
       "name": "Fairy Rise",
       "release_date": "2018-08-03T00:00:00.000Z",
       "web_slug": "fairy-rise"
     },
     "1000103": {
       "card_count": 110,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/forbidden-light?groupId=1000103&cardType=cards",
       "name": "Forbidden Light",
       "release_date": "2018-03-02T00:00:00.000Z",
       "web_slug": "forbidden-light"
     },
     "1000104": {
       "card_count": 63,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/ultra-force?groupId=1000104&cardType=cards",
       "name": "Ultra Force",
       "release_date": "2018-01-19T00:00:00.000Z",
       "web_slug": "ultra-force"
     },
     "1000105": {
       "card_count": 78,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/ultra-sun?groupId=1000105&cardType=cards",
       "name": "Ultra Sun",
       "release_date": "2017-12-08T00:00:00.000Z",
       "web_slug": "ultra-sun"
     },
     "1000106": {
       "card_count": 78,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/ultra-moon?groupId=1000106&cardType=cards",
       "name": "Ultra Moon",
       "release_date": "2017-12-08T00:00:00.000Z",
       "web_slug": "ultra-moon"
     },
     "1000107": {
       "card_count": 91,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/emerald-break?groupId=1000107&cardType=cards",
       "name": "Emerald Break",
       "release_date": "2015-03-14T00:00:00.000Z",
       "web_slug": "emerald-break"
     },
     "1000108": {
       "card_count": 34,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/double-crisis?groupId=1000108&cardType=cards",
       "name": "Double Crisis",
       "release_date": "2015-01-30T00:00:00.000Z",
       "web_slug": "double-crisis"
     },
     "1000109": {
       "card_count": 80,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/gaia-volcano?groupId=1000109&cardType=cards",
       "name": "Gaia Volcano",
       "release_date": "2014-12-12T00:00:00.000Z",
       "web_slug": "gaia-volcano"
     },
     "1000110": {
       "card_count": 80,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/tidal-storm?groupId=1000110&cardType=cards",
       "name": "Tidal Storm",
       "release_date": "2014-12-12T00:00:00.000Z",
       "web_slug": "tidal-storm"
     },
     "1000112": {
       "card_count": 97,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/phantom-gate?groupId=1000112&cardType=cards",
       "name": "Phantom Gate",
       "release_date": "2014-09-13T00:00:00.000Z",
       "web_slug": "phantom-gate"
     },
     "1000113": {
       "card_count": 105,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/rising-fist?groupId=1000113&cardType=cards",
       "name": "Rising Fist",
       "release_date": "2014-06-14T00:00:00.000Z",
       "web_slug": "rising-fist"
     },
     "1000114": {
       "card_count": 90,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/wild-blaze?groupId=1000114&cardType=cards",
       "name": "Wild Blaze",
       "release_date": "2014-03-15T00:00:00.000Z",
       "web_slug": "wild-blaze"
     },
     "1000117": {
       "card_count": 63,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/collection-y?groupId=1000117&cardType=cards",
       "name": "Collection Y",
       "release_date": "2013-12-13T00:00:00.000Z",
       "web_slug": "collection-y"
     },
     "1000118": {
       "card_count": 63,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/collection-x?groupId=1000118&cardType=cards",
       "name": "Collection X",
       "release_date": "2013-12-13T00:00:00.000Z",
       "web_slug": "collection-x"
     },
     "1000119": {
       "card_count": 39,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/xy-beginning-set%2C-kalos-starter-set?groupId=1000119&cardType=cards",
       "name": "(XY Beginning Set, Kalos Starter Set)",
       "release_date": "2013-11-08T00:00:00.000Z",
       "web_slug": "xy-beginning-set,-kalos-starter-set"
     },
     "1000120": {
       "card_count": 262,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/vstar-universe?groupId=1000120&cardType=cards",
       "name": "VSTAR Universe",
       "release_date": "2022-12-02T00:00:00.000Z",
       "web_slug": "vstar-universe"
     },
     "1000121": {
       "card_count": 91,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/split-earth?groupId=1000121&cardType=cards",
       "name": "Split Earth",
       "release_date": "2000-10-20T00:00:00.000Z",
       "web_slug": "split-earth"
     },
     "1000122": {
       "card_count": 90,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/wind-from-the-sea?groupId=1000122&cardType=cards",
       "name": "Wind from the Sea",
       "release_date": "2000-10-20T00:00:00.000Z",
       "web_slug": "wind-from-the-sea"
     },
     "1000123": {
       "card_count": 91,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/mysterious-mountains?groupId=1000123&cardType=cards",
       "name": "Mysterious Mountains",
       "release_date": "2002-09-20T00:00:00.000Z",
       "web_slug": "mysterious-mountains"
     },
     "1000124": {
       "card_count": 108,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/violet-ex?groupId=1000124&cardType=cards",
       "name": "Violet ex",
       "release_date": "2023-01-20T00:00:00.000Z",
       "web_slug": "violet-ex"
     },
     "1000133": {
       "card_count": 18,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/southern-islands?groupId=1000133&cardType=cards",
       "name": "Southern Islands",
       "release_date": "2000-07-08T00:00:00.000Z",
       "web_slug": "southern-islands"
     },
     "1000134": {
       "card_count": 64,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/darkness-that-consumes-light%2Clight-consuming-darkness?groupId=1000134&cardType=cards",
       "name": "(Darkness that Consumes Light,Light-Consuming Darkness)",
       "release_date": "2018-03-02T00:00:00.000Z",
       "web_slug": "darkness-that-consumes-light,light-consuming-darkness"
     },
     "1000136": {
       "card_count": 103,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/triplet-beat?groupId=1000136&cardType=cards",
       "name": "Triplet Beat",
       "release_date": "2023-03-10T00:00:00.000Z",
       "web_slug": "triplet-beat"
     },
     "1000140": {
       "card_count": 99,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/clay-burst?groupId=1000140&cardType=cards",
       "name": "Clay Burst",
       "release_date": "2023-04-14T00:00:00.000Z",
       "web_slug": "clay-burst"
     },
     "1000141": {
       "card_count": 99,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/snow-hazard?groupId=1000141&cardType=cards",
       "name": "Snow Hazard",
       "release_date": "2023-04-14T00:00:00.000Z",
       "web_slug": "snow-hazard"
     },
     "1000142": {
       "card_count": 210,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/pokemon-151?groupId=1000142&cardType=cards",
       "name": "Pokemon 151",
       "release_date": "2023-06-16T00:00:00.000Z",
       "web_slug": "pokemon-151"
     },
     "1000143": {
       "card_count": 141,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/ruler-of-the-black-flame?groupId=1000143&cardType=cards",
       "name": "Ruler of the Black Flame",
       "release_date": "2023-07-28T00:00:00.000Z",
       "web_slug": "ruler-of-the-black-flame"
     },
     "1000144": {
       "card_count": 92,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/raging-surf?groupId=1000144&cardType=cards",
       "name": "Raging Surf",
       "release_date": "2023-09-22T00:00:00.000Z",
       "web_slug": "raging-surf"
     },
     "1000145": {
       "card_count": 95,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/future-flash?groupId=1000145&cardType=cards",
       "name": "Future Flash",
       "release_date": "2023-10-27T00:00:00.000Z",
       "web_slug": "future-flash"
     },
     "1000146": {
       "card_count": 95,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/ancient-roar?groupId=1000146&cardType=cards",
       "name": "Ancient Roar",
       "release_date": "2023-10-27T00:00:00.000Z",
       "web_slug": "ancient-roar"
     },
     "1000147": {
       "card_count": 360,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/shiny-treasure-ex?groupId=1000147&cardType=cards",
       "name": "Shiny Treasure ex",
       "release_date": "2023-12-01T00:00:00.000Z",
       "web_slug": "shiny-treasure-ex"
     },
     "1000148": {
       "card_count": 100,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/cyber-judge?groupId=1000148&cardType=cards",
       "name": "Cyber Judge",
       "release_date": "2024-01-26T00:00:00.000Z",
       "web_slug": "cyber-judge"
     },
     "1000149": {
       "card_count": 100,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/wild-force?groupId=1000149&cardType=cards",
       "name": "Wild Force",
       "release_date": "2024-01-26T00:00:00.000Z",
       "web_slug": "wild-force"
     },
     "1000158": {
       "card_count": 81,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/reviving-legends?groupId=1000158&cardType=cards",
       "name": "Reviving Legends",
       "release_date": "2010-02-11T00:00:00.000Z",
       "web_slug": "reviving-legends"
     },
     "1000159": {
       "card_count": 96,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/crimson-haze?groupId=1000159&cardType=cards",
       "name": "Crimson Haze",
       "release_date": "2024-03-22T00:00:00.000Z",
       "web_slug": "crimson-haze"
     },
     "1000166": {
       "card_count": 133,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/mask-of-change?groupId=1000166&cardType=cards",
       "name": "Mask of Change",
       "release_date": "2024-04-26T00:00:00.000Z",
       "web_slug": "mask-of-change"
     },
     "1000168": {
       "card_count": 94,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/night-wanderer?groupId=1000168&cardType=cards",
       "name": "Night Wanderer",
       "release_date": "2024-06-07T00:00:00.000Z",
       "web_slug": "night-wanderer"
     },
     "1000170": {
       "card_count": 135,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/stellar-miracle?groupId=1000170&cardType=cards",
       "name": "Stellar Miracle",
       "release_date": "2024-07-19T00:00:00.000Z",
       "web_slug": "stellar-miracle"
     },
     "1000172": {
       "card_count": 94,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/paradise-dragona?groupId=1000172&cardType=cards",
       "name": "Paradise Dragona",
       "release_date": "2024-09-13T00:00:00.000Z",
       "web_slug": "paradise-dragona"
     },
     "1000173": {
       "card_count": 188,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/the-best-of-xy?groupId=1000173&cardType=cards",
       "name": "The Best of XY",
       "release_date": "2017-11-11T00:00:00.000Z",
       "web_slug": "the-best-of-xy"
     },
     "1000178": {
       "card_count": 62,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/alolan-moonlight?groupId=1000178&cardType=cards",
       "name": "Alolan Moonlight",
       "release_date": "2016-12-09T00:00:00.000Z",
       "web_slug": "alolan-moonlight"
     },
     "1000181": {
       "card_count": 411,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/sun-and-moon-promos-jp?groupId=1000181&cardType=cards",
       "name": "Sun & Moon Promos (JP)",
       "release_date": "2016-12-09T00:00:00.000Z",
       "web_slug": "sun-and-moon-promos-jp"
     },
     "1000182": {
       "card_count": 86,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/champion-road?groupId=1000182&cardType=cards",
       "name": "Champion Road",
       "release_date": "2015-04-17T00:00:00.000Z",
       "web_slug": "champion-road"
     },
     "1000188": {
       "card_count": 27,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/premium-trainer-box?groupId=1000188&cardType=cards",
       "name": "Premium Trainer Box",
       "release_date": "",
       "web_slug": "premium-trainer-box"
     },
     "1000190": {
       "card_count": 59,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/fever-burst-fighter%2Cexplosive-warrior?groupId=1000190&cardType=cards",
       "name": "(Fever-Burst Fighter,Explosive Warrior)",
       "release_date": "2025-03-14T00:00:00.000Z",
       "web_slug": "fever-burst-fighter,explosive-warrior"
     },
     "1000191": {
       "card_count": 59,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/cruel-traitor%2Cruthless-rebel?groupId=1000191&cardType=cards",
       "name": "(Cruel Traitor,Ruthless Rebel)",
       "release_date": "2016-06-17T00:00:00.000Z",
       "web_slug": "cruel-traitor,ruthless-rebel"
     },
     "1000192": {
       "card_count": 140,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/premium-champion-pack?groupId=1000192&cardType=cards",
       "name": "Premium Champion Pack",
       "release_date": "",
       "web_slug": "premium-champion-pack"
     },
     "1000194": {
       "card_count": 88,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/awakening-psychic-king?groupId=1000194&cardType=cards",
       "name": "Awakening Psychic King",
       "release_date": "2015-12-11T00:00:00.000Z",
       "web_slug": "awakening-psychic-king"
     },
     "1000198": {
       "card_count": 89,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/rage-of-the-broken-sky%2C-heavens?groupId=1000198&cardType=cards",
       "name": "Rage of the Broken (Sky, Heavens)",
       "release_date": "2017-12-15T00:00:00.000Z",
       "web_slug": "rage-of-the-broken-sky,-heavens"
     },
     "1000202": {
       "card_count": 65,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/blue-impact%2C-shock?groupId=1000202&cardType=cards",
       "name": "Blue (Impact, Shock)",
       "release_date": "2015-09-26T00:00:00.000Z",
       "web_slug": "blue-impact,-shock"
     },
     "1000203": {
       "card_count": 27,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/legendary-holo%2C-shine-collection?groupId=1000203&cardType=cards",
       "name": "Legendary (Holo, Shine) Collection",
       "release_date": "2006-07-08T00:00:00.000Z",
       "web_slug": "legendary-holo,-shine-collection"
     },
     "1000204": {
       "card_count": 20,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/mega-rayquaza-ex-battle-deck?groupId=1000204&cardType=cards",
       "name": "Mega Rayquaza EX Battle Deck",
       "release_date": "",
       "web_slug": "mega-rayquaza-ex-battle-deck"
     },
     "1000205": {
       "card_count": 20,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/hyper-metal-chain-deck?groupId=1000205&cardType=cards",
       "name": "Hyper Metal Chain Deck",
       "release_date": "",
       "web_slug": "hyper-metal-chain-deck"
     },
     "1000206": {
       "card_count": 23,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/m-charizard-ex-mega-battle-deck?groupId=1000206&cardType=cards",
       "name": "M Charizard EX Mega Battle Deck",
       "release_date": "",
       "web_slug": "m-charizard-ex-mega-battle-deck"
     },
     "1000207": {
       "card_count": 15,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/xerneas-half-deck?groupId=1000207&cardType=cards",
       "name": "Xerneas Half Deck",
       "release_date": "",
       "web_slug": "xerneas-half-deck"
     },
     "1000208": {
       "card_count": 15,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/yveltal-half-deck?groupId=1000208&cardType=cards",
       "name": "Yveltal Half Deck",
       "release_date": "",
       "web_slug": "yveltal-half-deck"
     },
     "1000210": {
       "card_count": 17,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/mewtwo-vs-genesect-genesect?groupId=1000210&cardType=cards",
       "name": "Mewtwo Vs Genesect: Genesect",
       "release_date": "",
       "web_slug": "mewtwo-vs-genesect-genesect"
     },
     "1000211": {
       "card_count": 17,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/mewtwo-vs-genesect-mewtwo?groupId=1000211&cardType=cards",
       "name": "Mewtwo Vs Genesect: Mewtwo",
       "release_date": "",
       "web_slug": "mewtwo-vs-genesect-mewtwo"
     },
     "1000212": {
       "card_count": 19,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/blastoise-and-kyurem-combo-deck?groupId=1000212&cardType=cards",
       "name": "Blastoise & Kyurem Combo Deck",
       "release_date": "",
       "web_slug": "blastoise-and-kyurem-combo-deck"
     },
     "1000213": {
       "card_count": 25,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/shiny-collection?groupId=1000213&cardType=cards",
       "name": "Shiny Collection",
       "release_date": "2012-11-23T00:00:00.000Z",
       "web_slug": "shiny-collection"
     },
     "1000214": {
       "card_count": 55,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/everyone%27s-exciting-battle?groupId=1000214&cardType=cards",
       "name": "Everyone's Exciting Battle",
       "release_date": "",
       "web_slug": "everyone's-exciting-battle"
     },
     "1000215": {
       "card_count": 18,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/team-plasma-battle-gift-set?groupId=1000215&cardType=cards",
       "name": "Team Plasma Battle Gift Set",
       "release_date": "",
       "web_slug": "team-plasma-battle-gift-set"
     },
     "1000216": {
       "card_count": 18,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/keldeo-battle-strength-deck?groupId=1000216&cardType=cards",
       "name": "Keldeo Battle Strength Deck",
       "release_date": "",
       "web_slug": "keldeo-battle-strength-deck"
     },
     "1000217": {
       "card_count": 18,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/garchomp-half-deck?groupId=1000217&cardType=cards",
       "name": "Garchomp Half Deck",
       "release_date": "",
       "web_slug": "garchomp-half-deck"
     },
     "1000219": {
       "card_count": 20,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/dragon-selection?groupId=1000219&cardType=cards",
       "name": "Dragon Selection",
       "release_date": "2012-01-14T00:00:00.000Z",
       "web_slug": "dragon-selection"
     },
     "1000220": {
       "card_count": 99,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/ex-battle-boost?groupId=1000220&cardType=cards",
       "name": "EX Battle Boost",
       "release_date": "2012-09-14T00:00:00.000Z",
       "web_slug": "ex-battle-boost"
     },
     "1000221": {
       "card_count": 86,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/megalo-cannon?groupId=1000221&cardType=cards",
       "name": "Megalo Cannon",
       "release_date": "2013-06-14T00:00:00.000Z",
       "web_slug": "megalo-cannon"
     },
     "1000222": {
       "card_count": 55,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/dragon-blast?groupId=1000222&cardType=cards",
       "name": "Dragon Blast",
       "release_date": "2012-03-16T00:00:00.000Z",
       "web_slug": "dragon-blast"
     },
     "1000223": {
       "card_count": 57,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/hail-blizzard?groupId=1000223&cardType=cards",
       "name": "Hail Blizzard",
       "release_date": "2012-03-16T00:00:00.000Z",
       "web_slug": "hail-blizzard"
     },
     "1000224": {
       "card_count": 57,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/psycho-drive?groupId=1000224&cardType=cards",
       "name": "Psycho Drive",
       "release_date": "2011-09-16T00:00:00.000Z",
       "web_slug": "psycho-drive"
     },
     "1000225": {
       "card_count": 72,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/red-collection%2Cbw2?groupId=1000225&cardType=cards",
       "name": "(Red Collection,BW2)",
       "release_date": "2012-06-15T00:00:00.000Z",
       "web_slug": "red-collection,bw2"
     },
     "1000226": {
       "card_count": 56,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/white-collection%2Cbw1?groupId=1000226&cardType=cards",
       "name": "(White Collection,BW1)",
       "release_date": "2010-12-17T00:00:00.000Z",
       "web_slug": "white-collection,bw1"
     },
     "1000227": {
       "card_count": 56,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/black-collection?groupId=1000227&cardType=cards",
       "name": "Black Collection",
       "release_date": "2010-12-17T00:00:00.000Z",
       "web_slug": "black-collection"
     },
     "1000228": {
       "card_count": 81,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/clash-at-the-summit?groupId=1000228&cardType=cards",
       "name": "Clash at the Summit",
       "release_date": "2010-10-16T00:00:00.000Z",
       "web_slug": "clash-at-the-summit"
     },
     "1000229": {
       "card_count": 79,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/heartgold-collection?groupId=1000229&cardType=cards",
       "name": "HeartGold Collection",
       "release_date": "2009-10-09T00:00:00.000Z",
       "web_slug": "heartgold-collection"
     },
     "1000230": {
       "card_count": 71,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/soulsilver-collection?groupId=1000230&cardType=cards",
       "name": "SoulSilver Collection",
       "release_date": "2009-10-09T00:00:00.000Z",
       "web_slug": "soulsilver-collection"
     },
     "1000231": {
       "card_count": 40,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/lost-link?groupId=1000231&cardType=cards",
       "name": "Lost Link",
       "release_date": "2010-04-16T00:00:00.000Z",
       "web_slug": "lost-link"
     },
     "1000232": {
       "card_count": 90,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/advent-of-arceus?groupId=1000232&cardType=cards",
       "name": "Advent of Arceus",
       "release_date": "2009-07-08T00:00:00.000Z",
       "web_slug": "advent-of-arceus"
     },
     "1000233": {
       "card_count": 12,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/shaymin-lv.x-collection-pack?groupId=1000233&cardType=cards",
       "name": "Shaymin LV.X Collection Pack",
       "release_date": "",
       "web_slug": "shaymin-lv.x-collection-pack"
     },
     "1000234": {
       "card_count": 100,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/beat-of-the-frontier?groupId=1000234&cardType=cards",
       "name": "Beat of the Frontier",
       "release_date": "2008-12-05T00:00:00.000Z",
       "web_slug": "beat-of-the-frontier"
     },
     "1000235": {
       "card_count": 90,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/bonds-to-the-end-of-time?groupId=1000235&cardType=cards",
       "name": "Bonds to the End of Time",
       "release_date": "2008-07-10T00:00:00.000Z",
       "web_slug": "bonds-to-the-end-of-time"
     },
     "1000236": {
       "card_count": 96,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/galactic%27s-conquest?groupId=1000236&cardType=cards",
       "name": "Galactic's Conquest",
       "release_date": "2008-10-10T00:00:00.000Z",
       "web_slug": "galactic's-conquest"
     },
     "1000238": {
       "card_count": 373,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/xy-promos-jp?groupId=1000238&cardType=cards",
       "name": "XY Promos (JP)",
       "release_date": "2013-12-13T00:00:00.000Z",
       "web_slug": "xy-promos-jp"
     },
     "1000240": {
       "card_count": 38,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/mythical-and-legendary-collection%2C-dream-shine-collection?groupId=1000240&cardType=cards",
       "name": "(Mythical & Legendary Collection, Dream Shine Collection)",
       "release_date": "2016-07-08T00:00:00.000Z",
       "web_slug": "mythical-and-legendary-collection,-dream-shine-collection"
     },
     "1000242": {
       "card_count": 70,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/moonlit-pursuit?groupId=1000242&cardType=cards",
       "name": "Moonlit Pursuit",
       "release_date": "2007-10-26T00:00:00.000Z",
       "web_slug": "moonlit-pursuit"
     },
     "1000243": {
       "card_count": 138,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/super-electric-breaker?groupId=1000243&cardType=cards",
       "name": "Super Electric Breaker",
       "release_date": "2024-10-18T00:00:00.000Z",
       "web_slug": "super-electric-breaker"
     },
     "1000245": {
       "card_count": 243,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/black-and-white-promos-jp?groupId=1000245&cardType=cards",
       "name": "Black & White Promos (JP)",
       "release_date": "2010-12-17T00:00:00.000Z",
       "web_slug": "black-and-white-promos-jp"
     },
     "1000251": {
       "card_count": 322,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/sword-and-shield-promos-jp?groupId=1000251&cardType=cards",
       "name": "Sword & Shield Promos (JP)",
       "release_date": "2019-12-06T00:00:00.000Z",
       "web_slug": "sword-and-shield-promos-jp"
     },
     "1000252": {
       "card_count": 19,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/old-maid?groupId=1000252&cardType=cards",
       "name": "Old Maid",
       "release_date": "",
       "web_slug": "old-maid"
     },
     "1000253": {
       "card_count": 19,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/old-maid-super-high-tension?groupId=1000253&cardType=cards",
       "name": "Old Maid Super High Tension",
       "release_date": "",
       "web_slug": "old-maid-super-high-tension"
     },
     "1000254": {
       "card_count": 4,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/unnumbered-promos-1996?groupId=1000254&cardType=cards",
       "name": "Unnumbered Promos (1996)",
       "release_date": "1996-10-20T00:00:00.000Z",
       "web_slug": "unnumbered-promos-1996"
     },
     "1000255": {
       "card_count": 25,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/unnumbered-promos-1997?groupId=1000255&cardType=cards",
       "name": "Unnumbered Promos (1997)",
       "release_date": "1997-01-01T00:00:00.000Z",
       "web_slug": "unnumbered-promos-1997"
     },
     "1000256": {
       "card_count": 27,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/unnumbered-promos-1998?groupId=1000256&cardType=cards",
       "name": "Unnumbered Promos (1998)",
       "release_date": "1998-01-01T00:00:00.000Z",
       "web_slug": "unnumbered-promos-1998"
     },
     "1000257": {
       "card_count": 41,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/unnumbered-promos-1999?groupId=1000257&cardType=cards",
       "name": "Unnumbered Promos (1999)",
       "release_date": "1999-01-01T00:00:00.000Z",
       "web_slug": "unnumbered-promos-1999"
     },
     "1000258": {
       "card_count": 54,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/unnumbered-promos-2000?groupId=1000258&cardType=cards",
       "name": "Unnumbered Promos (2000)",
       "release_date": "2000-01-01T00:00:00.000Z",
       "web_slug": "unnumbered-promos-2000"
     },
     "1000259": {
       "card_count": 10,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/unnumbered-promos-2001?groupId=1000259&cardType=cards",
       "name": "Unnumbered Promos (2001)",
       "release_date": "2001-01-01T00:00:00.000Z",
       "web_slug": "unnumbered-promos-2001"
     },
     "1000264": {
       "card_count": 36,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/vending-series-1-blue?groupId=1000264&cardType=cards",
       "name": "Vending Series 1 (Blue)",
       "release_date": "1998-03-01T00:00:00.000Z",
       "web_slug": "vending-series-1-blue"
     },
     "1000265": {
       "card_count": 36,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/vending-series-2-red?groupId=1000265&cardType=cards",
       "name": "Vending Series 2 (Red)",
       "release_date": "1998-06-01T00:00:00.000Z",
       "web_slug": "vending-series-2-red"
     },
     "1000266": {
       "card_count": 53,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/vending-series-3-green?groupId=1000266&cardType=cards",
       "name": "Vending Series 3 (Green)",
       "release_date": "1998-09-01T00:00:00.000Z",
       "web_slug": "vending-series-3-green"
     },
     "1000267": {
       "card_count": 154,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/pokemon-monsters-carddass?groupId=1000267&cardType=cards",
       "name": "Pokemon Monsters Carddass",
       "release_date": "1996-01-01T00:00:00.000Z",
       "web_slug": "pokemon-monsters-carddass"
     },
     "1000268": {
       "card_count": 237,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/terastal-festival-ex?groupId=1000268&cardType=cards",
       "name": "Terastal Festival ex",
       "release_date": "2024-12-02T00:00:00.000Z",
       "web_slug": "terastal-festival-ex"
     },
     "1000296": {
       "card_count": 65,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/cry-from-the-mysterious?groupId=1000296&cardType=cards",
       "name": "Cry From the Mysterious",
       "release_date": "2008-03-14T00:00:00.000Z",
       "web_slug": "cry-from-the-mysterious"
     },
     "1000302": {
       "card_count": 49,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/pokemon-web?groupId=1000302&cardType=cards",
       "name": "Pokemon Web",
       "release_date": "2000-10-01T00:00:00.000Z",
       "web_slug": "pokemon-web"
     },
     "1000311": {
       "card_count": 132,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/battle-partners?groupId=1000311&cardType=cards",
       "name": "Battle Partners",
       "release_date": "2025-01-24T00:00:00.000Z",
       "web_slug": "battle-partners"
     },
     "1000327": {
       "card_count": 70,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/dawn-dash?groupId=1000327&cardType=cards",
       "name": "Dawn Dash",
       "release_date": "2007-10-26T00:00:00.000Z",
       "web_slug": "dawn-dash"
     },
     "1000333": {
       "card_count": 466,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/topsun?groupId=1000333&cardType=cards",
       "name": "Topsun",
       "release_date": "1997-01-01T00:00:00.000Z",
       "web_slug": "topsun"
     },
     "1000334": {
       "card_count": 306,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/bandai-pokemon-carddass?groupId=1000334&cardType=cards",
       "name": "BANDAI Pokemon Carddass",
       "release_date": "1996-01-01T00:00:00.000Z",
       "web_slug": "bandai-pokemon-carddass"
     },
     "1000373": {
       "card_count": 6,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/mcdonald%27s-promo-2025?groupId=1000373&cardType=cards",
       "name": "McDonald's Promo (2025)",
       "release_date": "",
       "web_slug": "mcdonald's-promo-2025"
     },
     "24260": {
       "card_count": 92,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/hot-air-arena?groupId=24260&cardType=cards",
       "name": "Hot Air Arena",
       "release_date": "2025-03-14T00:00:00.000Z",
       "web_slug": "hot-air-arena"
     },
     "24310": {
       "card_count": 132,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/glory-of-team-rocket?groupId=24310&cardType=cards",
       "name": "Glory of Team Rocket",
       "release_date": "2025-04-18T00:00:00.000Z",
       "web_slug": "glory-of-team-rocket"
     },
     "24349": {
       "card_count": 334,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/black-bolt?groupId=24349&cardType=cards",
       "name": "Black Bolt",
       "release_date": "2025-07-18T00:00:00.000Z",
       "web_slug": "black-bolt"
     },
     "24350": {
       "card_count": 326,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/white-flare?groupId=24350&cardType=cards",
       "name": "White Flare",
       "release_date": "2025-07-18T00:00:00.000Z",
       "web_slug": "white-flare"
     },
     "24399": {
       "card_count": 92,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/mega-brave?groupId=24399&cardType=cards",
       "name": "Mega Brave",
       "release_date": "2025-08-01T00:00:00.000Z",
       "web_slug": "mega-brave"
     },
     "24400": {
       "card_count": 92,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/mega-symphonia?groupId=24400&cardType=cards",
       "name": "Mega Symphonia",
       "release_date": "2025-08-01T00:00:00.000Z",
       "web_slug": "mega-symphonia"
     },
     "24459": {
       "card_count": 116,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/inferno-x?groupId=24459&cardType=cards",
       "name": "Inferno X",
       "release_date": "2025-09-26T00:00:00.000Z",
       "web_slug": "inferno-x"
     },
     "24499": {
       "card_count": 486,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/mega-dream-ex?groupId=24499&cardType=cards",
       "name": "MEGA Dream ex",
       "release_date": "2025-11-28T00:00:00.000Z",
       "web_slug": "mega-dream-ex"
     },
     "24600": {
       "card_count": 117,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/nihil-zero?groupId=24600&cardType=cards",
       "name": "Nihil Zero",
       "release_date": "2026-01-23T00:00:00.000Z",
       "web_slug": "nihil-zero"
     },
     "24653": {
       "card_count": 120,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/ninja-spinner?groupId=24653&cardType=cards",
       "name": "Ninja Spinner",
       "release_date": "2026-03-13T00:00:00.000Z",
       "web_slug": "ninja-spinner"
     },
     "24711": {
       "card_count": 118,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/abyss-eye?groupId=24711&cardType=cards",
       "name": "Abyss Eye",
       "release_date": "2026-05-22T00:00:00.000Z",
       "web_slug": "abyss-eye"
     },
     "24721": {
       "card_count": 176,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/m6a-30th-celebration?groupId=24721&cardType=cards",
       "name": "M6a: 30th Celebration",
       "release_date": "2026-09-16T00:00:00.000Z",
       "web_slug": "m6a-30th-celebration"
     },
     "24791": {
       "card_count": 116,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/storm-emeralda?groupId=24791&cardType=cards",
       "name": "Storm Emeralda",
       "release_date": "2026-07-31T00:00:00.000Z",
       "web_slug": "storm-emeralda"
     },
     "24956": {
       "card_count": 114,
+      "collectr_url": "https://app.getcollectr.com/sets/category/3/aura-seeker?groupId=24956&cardType=cards",
       "name": "Aura Seeker",
       "release_date": "2026-11-27T00:00:00.000Z",
       "web_slug": "aura-seeker"
